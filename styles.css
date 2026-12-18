@@ -574,6 +574,8 @@ h2.sec-title{
 .hero-plain::after{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:1px;
   background:linear-gradient(90deg,rgba(255,255,255,0),rgba(239,106,114,.5),rgba(255,255,255,0))}
 .hero-plain .hero-veil,.hero-plain .hero-fade{display:none}
-.hero-plain .hero-in{padding-block-start:clamp(120px,26vw,180px)}
+.hero-plain{align-items:center}
+.hero-plain .hero-in{padding-block:clamp(110px,24vw,160px) clamp(64px,13vw,104px)}
+.hero-plain .hero-mark{display:none}
 .hero-plain h1{max-width:15ch}
 .hero-plain .hero-sub{color:rgba(255,255,255,.62)}
