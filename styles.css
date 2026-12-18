@@ -583,3 +583,10 @@ h2.sec-title{
 .hero-plain .hero-scroll{inset-inline:0;margin-inline:auto;text-align:center}
 .hero-plain h1{max-width:15ch}
 .hero-plain .hero-sub{color:rgba(255,255,255,.62)}
+
+/* offline notices */
+.offline-strip{position:fixed;inset-block-start:0;inset-inline:0;z-index:60;margin:0;
+  padding:9px 14px;text-align:center;font-size:12.5px;line-height:1.6;
+  background:rgba(190,26,34,.94);color:#fff;font-family:var(--body)}
+.form-offline{margin:12px 0 0;font-size:12.5px;line-height:1.8;color:#ffb9bd;
+  border:1px solid rgba(239,106,114,.4);border-radius:12px;padding:10px 12px;background:rgba(190,26,34,.12)}

@@ -73,9 +73,22 @@
 
 
   /* ---- lead form: compose a WhatsApp message from the fields ---- */
-  var lead = document.getElementById('lead');
+  var LEAD_FORM = document.getElementById('lead');
+  var showOffline = function (form) {
+    if (!form) { return; }
+    var note = form.querySelector('.form-offline');
+    if (!note) {
+      note = document.createElement('p');
+      note.className = 'form-offline';
+      note.setAttribute('role', 'status');
+      (form.querySelector('.lead-foot') || form).appendChild(note);
+    }
+    note.textContent = 'إنت مش متصل بالنت دلوقتي، فمش هينفع نفتح واتساب. البيانات اللي كتبتها لسه هنا، جرّب تاني أول ما النت يرجع، أو اتصل على 0109 287 5781.';
+  };
+  var lead = LEAD_FORM;
   if (lead) {
     lead.addEventListener('submit', function (event) {
+      if (!navigator.onLine) { event.preventDefault(); showOffline(lead); return; }
       var nameEl = document.getElementById('lead-name');
       var phoneEl = document.getElementById('lead-phone');
       var wantEl = lead.querySelector('input[name="want"]:checked');
@@ -104,6 +117,7 @@
   var viewing = document.getElementById('viewing');
   if (viewing) {
     viewing.addEventListener('submit', function (event) {
+      if (!navigator.onLine) { event.preventDefault(); showOffline(viewing); return; }
       var nameEl = document.getElementById('view-name');
       var phoneEl = document.getElementById('view-phone');
       var areaEl = document.getElementById('view-area');
@@ -284,6 +298,32 @@
 })();
 
 /* installable app */
+/* offline: a small strip so nobody wonders why WhatsApp does not open */
+(function () {
+  var strip = null;
+  var build = function () {
+    if (strip) { return strip; }
+    strip = document.createElement('p');
+    strip.className = 'offline-strip';
+    strip.setAttribute('role', 'status');
+    strip.innerHTML = 'إنت مش متصل بالنت. الصفحة شغالة عادي، لكن الواتساب والإرسال محتاجين نت.';
+    document.body.appendChild(strip);
+    return strip;
+  };
+  var sync = function () {
+    if (navigator.onLine) { if (strip) { strip.remove(); strip = null; } }
+    else { build(); }
+  };
+  addEventListener('online', sync);
+  addEventListener('offline', sync);
+  if (document.readyState === 'loading') { addEventListener('DOMContentLoaded', sync); } else { sync(); }
+})();
+
+/* installable app + offline shell */
 if('serviceWorker' in navigator && location.protocol.startsWith('http')){
-  addEventListener('load',()=>{navigator.serviceWorker.register('./sw.js').catch(()=>{})});
+  addEventListener('load',function(){
+    navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(function(reg){
+      reg.update().catch(function(){});
+    }).catch(function(){});
+  });
 }
