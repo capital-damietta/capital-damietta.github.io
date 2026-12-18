@@ -464,3 +464,24 @@ h2.sec-title{
 .area-empty-title{margin:0 0 9px;font-family:var(--display);font-weight:700;font-size:clamp(17px,3.9vw,21px);color:#fff}
 .area-empty-note{margin:0 0 20px;font-size:14px;line-height:1.9;color:var(--text-2);text-wrap:pretty}
 .area-empty-btn{min-height:52px}
+
+/* installment calculator */
+.calc{padding:var(--sec) 0;background:var(--bg)}
+.calc-grid{display:grid;gap:clamp(18px,3.4vw,26px)}
+@media (min-width:860px){.calc-grid{grid-template-columns:1fr 1fr;align-items:start;gap:clamp(24px,4vw,40px)}}
+.calc-form{display:grid;gap:14px}
+@media (min-width:560px) and (max-width:859px){.calc-form{grid-template-columns:1fr 1fr}}
+.calc-out{border:1px solid var(--line-2);border-radius:18px;padding:clamp(20px,4vw,30px);
+  background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.01));box-shadow:0 30px 70px -54px #000}
+.calc-label{margin:0;font-size:12px;letter-spacing:.12em;color:var(--text-3);text-transform:uppercase}
+.calc-monthly{display:flex;align-items:baseline;gap:10px;margin:8px 0 18px}
+.calc-monthly b{font-family:var(--display);font-weight:800;font-size:clamp(38px,9vw,54px);line-height:1;
+  color:#fff;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.calc-monthly span{font-size:13px;color:var(--text-3)}
+.calc-rows{display:grid;gap:10px;margin:0 0 18px;padding:0}
+.calc-rows>div{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  padding-block-end:9px;border-block-end:1px solid var(--line)}
+.calc-rows dt{font-size:13px;color:var(--text-2)}
+.calc-rows dd{margin:0;font-family:var(--display);font-weight:700;font-size:15px;color:#fff;font-variant-numeric:tabular-nums}
+.calc-caveat{margin:0;font-size:12.5px;line-height:1.75;color:var(--text-3)}
+.calc-hint{margin:clamp(16px,3vw,22px) 0 0;font-size:12.5px;color:var(--text-3)}

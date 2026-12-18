@@ -144,6 +144,41 @@
     window.addEventListener('hashchange', revealAreaForHash);
   }
 
+
+  /* ---- installment calculator (pure arithmetic, no invented rate) ---- */
+  var calcForm = document.getElementById('calc-form');
+  if (calcForm) {
+    var fmt = function (n) {
+      if (!isFinite(n)) { return '—'; }
+      return Math.round(n).toLocaleString('en-US');
+    };
+    var readNum = function (id, fallback) {
+      var el = document.getElementById(id);
+      var v = el ? parseFloat(el.value) : NaN;
+      return isFinite(v) ? v : fallback;
+    };
+    var recalc = function () {
+      var price = Math.max(0, readNum('calc-price', 0));
+      var downPct = Math.min(100, Math.max(0, readNum('calc-down', 0)));
+      var years = Math.max(1, readNum('calc-years', 1));
+      var rate = Math.max(0, readNum('calc-rate', 0));
+      var down = price * downPct / 100;
+      var financed = price - down;
+      var months = Math.round(years * 12);
+      var total = financed * (1 + (rate / 100) * years);
+      var monthly = months > 0 ? total / months : 0;
+      var set = function (id, v) { var el = document.getElementById(id); if (el) { el.textContent = v; } };
+      set('calc-monthly', fmt(monthly));
+      set('calc-down-amount', fmt(down));
+      set('calc-financed', fmt(financed));
+      set('calc-total', fmt(total));
+      set('calc-count', String(months));
+    };
+    calcForm.addEventListener('input', recalc);
+    calcForm.addEventListener('submit', function (e) { e.preventDefault(); recalc(); });
+    recalc();
+  }
+
   /* ---- per-unit link ---- */
   var copyUnit = function (btn) {
     var id = btn.getAttribute('data-copy');
