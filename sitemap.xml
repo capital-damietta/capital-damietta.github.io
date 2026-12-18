@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://capital-damietta.github.io/</loc>
+    <loc>https://capital-damietta.netlify.app/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url><loc>https://capital-damietta.github.io/unit-1.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://capital-damietta.github.io/unit-2.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://capital-damietta.github.io/unit-3.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://capital-damietta.github.io/unit-4.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://capital-damietta.github.io/unit-5.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://capital-damietta.github.io/unit-6.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://capital-damietta.github.io/unit-7.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://capital-damietta.github.io/unit-8.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://capital-damietta.github.io/unit-9.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
 </urlset>

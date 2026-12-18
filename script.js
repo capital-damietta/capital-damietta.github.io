@@ -181,9 +181,13 @@
 
   /* ---- per-unit link ---- */
   var copyUnit = function (btn) {
+    var fixed = btn.getAttribute('data-copy-url');
+    if (fixed) {
+      var copyFixed = function () { return fixed; };
+    }
     var id = btn.getAttribute('data-copy');
-    if (!id) { return; }
-    var url = window.location.origin + window.location.pathname + '#' + id;
+    if (!id && !fixed) { return; }
+    var url = fixed || (window.location.origin + window.location.pathname.replace(/[^/]*$/, '') + id + '.html');
     var done = function () {
       var label = btn.querySelector('.copy-txt');
       if (!label) { return; }

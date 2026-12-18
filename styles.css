@@ -485,3 +485,36 @@ h2.sec-title{
 .calc-rows dd{margin:0;font-family:var(--display);font-weight:700;font-size:15px;color:#fff;font-variant-numeric:tabular-nums}
 .calc-caveat{margin:0;font-size:12.5px;line-height:1.75;color:var(--text-3)}
 .calc-hint{margin:clamp(16px,3vw,22px) 0 0;font-size:12.5px;color:var(--text-3)}
+
+/* unit page + share */
+.card-title-link{color:inherit;text-decoration:none;transition:color .25s ease}
+.card-title-link:hover{color:var(--red-soft)}
+.share-btn{display:none}
+.js .share-btn{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 11px;
+  border:1px solid var(--line);border-radius:999px;font-size:11.5px;font-weight:600;color:var(--text-3);
+  transition:color .25s ease,border-color .25s ease,background .25s ease}
+.share-btn svg{width:13px;height:13px}
+.share-btn:hover{color:#fff;border-color:var(--line-2);background:rgba(255,255,255,.05)}
+.js .copy-btn{margin-inline-start:0}
+.unit-page{background:var(--bg)}
+.unit-top{padding:calc(var(--sec) * .62) 0 0}
+.unit-top h1{font-family:var(--display);font-weight:800;font-size:clamp(25px,6.2vw,42px);line-height:1.22;
+  margin:12px 0 10px;letter-spacing:-.012em;text-wrap:pretty}
+.unit-place{margin:0;font-size:13.5px;color:var(--text-3)}
+.unit-detail{padding:clamp(22px,4vw,34px) 0 clamp(30px,6vw,50px)}
+.unit-grid{display:grid;gap:clamp(20px,3.6vw,34px)}
+@media (min-width:860px){.unit-grid{grid-template-columns:1.12fr .88fr;align-items:start}}
+.unit-photo{margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line-2);background:var(--bg-2);
+  box-shadow:0 34px 80px -60px #000}
+.unit-photo img{display:block;width:100%;height:auto}
+.unit-photo figcaption{padding:11px 14px;font-size:12px;line-height:1.6;color:var(--text-3);border-block-start:1px solid var(--line)}
+.unit-facts{display:flex;flex-direction:column;gap:14px}
+.unit-cta{display:flex;flex-wrap:wrap;gap:10px;margin-block-start:4px}
+.unit-cta .btn{flex:1 1 auto}
+.unit-page .copy-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 18px;
+  border:1px solid var(--line-2);border-radius:var(--r);font-size:14px;font-weight:600;color:#fff;background:transparent}
+.unit-page .copy-btn:hover{background:rgba(255,255,255,.05)}
+.unit-next{padding:0 0 var(--sec)}
+.unit-next-in{display:flex;flex-wrap:wrap;gap:10px}
+.unit-next-in .btn{min-height:50px;padding:0 22px;font-size:14px}
+@media (max-width:560px){.unit-cta .btn,.unit-next-in .btn{width:100%}}
