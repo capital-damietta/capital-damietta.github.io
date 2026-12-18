@@ -230,15 +230,15 @@ body{background:var(--d-bg);color:var(--d-text)}
 .price.na{color:rgba(243,240,234,.8)}
 .card h3{color:var(--d-text)}
 .size{font-size:15px;font-weight:600;color:var(--d-text);letter-spacing:.01em}
-.place{color:var(--d-muted-2)}
+.place{color:rgba(243,240,234,.52)}
 .terms{color:var(--d-red)}
 .meta{color:var(--d-muted)}
 .meta li::before{background:rgba(255,255,255,.28)}
 .card-link{color:var(--d-red);border-block-end:1px solid rgba(242,86,95,.45)}
 .card-link:hover{color:#fff;border-color:#fff}
-.fine{color:rgba(243,240,234,.36)}
+.fine{color:rgba(243,240,234,.5)}
 .card-flat{background:linear-gradient(180deg,#191920 0%,#131317 100%);border-block-end:1px solid rgba(255,255,255,.07)}
-.card-flat .word{color:rgba(243,240,234,.22)}
+.card-flat .word{color:rgba(243,240,234,.26)}
 
 /* trust */
 .trust{background:var(--d-surface-2);border-block:1px solid rgba(255,255,255,.06)}
@@ -254,7 +254,7 @@ body{background:var(--d-bg);color:var(--d-text)}
 .facts>div{border-block-start:1px solid var(--d-line)}
 .facts dt{color:var(--d-muted-2)}
 .facts dd{color:var(--d-text)}
-.src{color:rgba(243,240,234,.4)}
+.src{color:rgba(243,240,234,.5)}
 .src a{color:var(--d-red);border-block-end:1px solid rgba(242,86,95,.4)}
 .area-media img{border:1px solid rgba(255,255,255,.08)}
 
