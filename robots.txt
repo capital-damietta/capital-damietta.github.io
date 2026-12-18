@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://capital-damietta.github.io/sitemap.xml
