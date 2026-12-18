@@ -1,5 +1,5 @@
 /* CAPITAL — offline shell */
-const VERSION = 'capital-shell-v13';
+const VERSION = 'capital-shell-v14';
 const SHELL = [
   './', './index.html', './styles.css', './script.js', './manifest.webmanifest',
   './brand/logo-capital.png', './brand/logo-capital.webp', './brand/icon-192.png',
@@ -64,7 +64,8 @@ self.addEventListener('fetch', event => {
   event.respondWith((async () => {
     const cache = await caches.open(VERSION);
     const hit = await cache.match(request, {ignoreSearch: true});
-    if (hit) {
+    const cacheFirst = request.destination === 'font' || request.destination === 'image';
+    if (cacheFirst && hit) {
       fetch(request).then(res => { if (res && res.ok) { cache.put(request, res.clone()); } }).catch(() => {});
       return hit;
     }
@@ -73,6 +74,7 @@ self.addEventListener('fetch', event => {
       if (res && res.ok) { cache.put(request, res.clone()); }
       return res;
     } catch (error) {
+      if (hit) { return hit; }
       return new Response('', {status: 504, statusText: 'offline'});
     }
   })());
