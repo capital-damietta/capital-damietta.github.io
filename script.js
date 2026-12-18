@@ -109,6 +109,11 @@
     });
     var all = document.querySelector('.chips [data-filter="all"]');
     if (all) { all.click(); }
+    var panel = document.querySelector('.area-panel.is-active');
+    var chipsBar = document.querySelector('.chips');
+    if (chipsBar) {
+      chipsBar.hidden = !(panel && panel.querySelectorAll('.card').length);
+    }
   };
   if (areaTabs.length) {
     areaTabs.forEach(function (tab) {
