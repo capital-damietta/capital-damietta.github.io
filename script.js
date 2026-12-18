@@ -127,7 +127,13 @@
         }
       });
     });
-    selectArea('damietta');
+    var startArea = 'damietta';
+    var damiettaPanel = document.querySelector('.area-panel[data-area="damietta"]');
+    if (damiettaPanel && !damiettaPanel.querySelector('.card')) {
+      var firstWithCards = areaPanels.filter(function (p) { return p.querySelector('.card'); })[0];
+      if (firstWithCards) { startArea = firstWithCards.getAttribute('data-area'); }
+    }
+    selectArea(startArea);
     /* a link to a unit in another area opens that area first */
     var revealAreaForHash = function () {
       var id = window.location.hash.slice(1);
