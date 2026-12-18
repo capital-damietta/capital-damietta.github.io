@@ -25,7 +25,7 @@ html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-block-s
   --line-2:rgba(255,255,255,.17);
   --text:#f2efe9;
   --text-2:rgba(242,239,233,.70);
-  --text-3:rgba(242,239,233,.46);
+  --text-3:rgba(242,239,233,.56);
   --red:#b3161f;
   --red-hi:#c81d28;
   --red-soft:#ef6a72;
@@ -93,6 +93,10 @@ h2.sec-title{
   overflow:hidden;background:#050506;color:#fff;isolation:isolate;
 }
 .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+@media (prefers-reduced-motion: no-preference){
+  .hero-img{animation:heroDrift 30s ease-in-out infinite alternate;transform-origin:50% 46%}
+  @keyframes heroDrift{from{transform:scale(1.02)}to{transform:scale(1.08)}}
+}
 .hero-veil{position:absolute;inset:0;background:
   linear-gradient(180deg,rgba(5,5,7,.62) 0%,rgba(5,5,7,.18) 30%,rgba(5,5,7,.52) 66%,rgba(5,5,7,.92) 100%);}
 .hero-fade{position:absolute;inset-inline:0;inset-block-end:0;height:34%;z-index:1;
@@ -166,7 +170,7 @@ h2.sec-title{
 .sec-head .kicker{margin-bottom:10px}
 .count{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--text-3);margin:0;font-variant-numeric:tabular-nums}
 .count::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--text-3);opacity:.6}
-.note{max-width:66ch;margin:0 0 clamp(24px,4vw,36px);font-size:14px;line-height:1.95;color:var(--text-3)}
+.note{max-width:66ch;margin:0 0 clamp(24px,4vw,36px);font-size:14.5px;line-height:1.95;color:var(--text-2);text-wrap:pretty}
 
 .chips{
   display:flex;align-items:center;gap:8px;flex-wrap:wrap;
@@ -241,7 +245,7 @@ h2.sec-title{
 .price small{font-family:var(--body);font-weight:400;font-size:12.5px;color:var(--text-3);letter-spacing:0}
 .price.na{font-family:var(--body);font-weight:600;font-size:15px;color:var(--text-2);letter-spacing:0;line-height:1.5}
 .card h3{font-family:var(--display);font-weight:700;font-size:clamp(17px,3.6vw,19px);line-height:1.5;margin:0;letter-spacing:-.005em;text-wrap:pretty}
-.place{margin:0;font-size:12.5px;color:var(--text-3);letter-spacing:.02em}
+.place{margin:0;font-size:12.5px;color:var(--text-2);letter-spacing:.02em;opacity:.85}
 .terms{display:flex;align-items:center;gap:8px;margin:2px 0 0;font-size:13px;color:var(--text-2);line-height:1.7}
 .terms::before{content:"";width:14px;height:1px;background:var(--line-2);flex:none}
 .terms:empty{display:none}
@@ -261,7 +265,7 @@ h2.sec-title{
 .copy-btn svg{width:13px;height:13px}
 .copy-btn:hover{color:var(--text);border-color:var(--line-2)}
 .copy-btn.done{color:#0a0a0c;background:var(--text);border-color:var(--text)}
-.fine{margin:10px 0 0;font-size:11.5px;color:var(--text-3);line-height:1.7}
+.fine{margin:10px 0 0;font-size:12px;color:var(--text-3);line-height:1.7}
 .fine:empty{display:none}
 
 /* featured first card on wide screens: a full-width band */
