@@ -254,7 +254,8 @@ h2.sec-title{
 .card-link svg{width:15px;height:15px;transition:transform .3s ease}
 .card-link:hover{color:var(--red-soft)}
 .card-link:hover svg{transform:translateX(-4px)}
-.copy-btn{margin-inline-start:auto;display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:0 12px;
+.copy-btn{display:none}
+.js .copy-btn{margin-inline-start:auto;display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:0 12px;
   border:1px solid var(--line);border-radius:999px;font-size:11.5px;font-weight:600;color:var(--text-3);
   transition:color .25s ease,border-color .25s ease,background .25s ease}
 .copy-btn svg{width:13px;height:13px}
