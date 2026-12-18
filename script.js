@@ -328,7 +328,7 @@ if('serviceWorker' in navigator && location.protocol.startsWith('http')){
   });
 }
 
-/* install-app strip */
+/* install-app strip: always visible unless dismissed */
 (function () {
   var bar = document.getElementById('install-bar');
   if (!bar) { return; }
@@ -336,51 +336,54 @@ if('serviceWorker' in navigator && location.protocol.startsWith('http')){
   var go = document.getElementById('install-go');
   var close = document.getElementById('install-close');
   var KEY = 'capital-install-dismissed';
-  try { if (localStorage.getItem(KEY) === '1') { return; } } catch (e) {}
-  var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches)
-    || window.navigator.standalone === true;
-  if (standalone) { return; }
+  try {
+    if (localStorage.getItem(KEY) === '1') { bar.remove(); return; }
+  } catch (e) {}
 
-  var dismissed = false;
   var dismiss = function () {
-    dismissed = true;
-    bar.hidden = true;
+    bar.remove();
     try { localStorage.setItem(KEY, '1'); } catch (e) {}
   };
   close.addEventListener('click', dismiss);
   window.addEventListener('appinstalled', dismiss);
 
   var deferred = null;
-  var ua = navigator.userAgent || '';
-  var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  var isSafari = /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|Chrome/.test(ua);
-
-  var show = function () { if (!dismissed) { bar.hidden = false; } };
-
-  window.addEventListener('beforeinstallprompt', function (event) {
-    event.preventDefault();
-    deferred = event;
-    show();
-  });
-
-  if (isIOS) {
-    text.textContent = isSafari
-      ? 'من سفاري: المشاركة ← إضافة إلى الشاشة الرئيسية'
-      : 'افتح الموقع في سفاري عشان تثبّت التطبيق';
-    go.textContent = 'تمام';
-    go.addEventListener('click', dismiss);
-    show();
-  }
-
-  go.addEventListener('click', function () {
-    if (!deferred) { return; }
+  var install = function () {
+    if (!deferred) { dismiss(); return; }
     var prompt = deferred;
     deferred = null;
     prompt.prompt();
     if (prompt.userChoice && prompt.userChoice.then) {
-      prompt.userChoice.then(function () { bar.hidden = true; }, function () {});
-    } else {
-      bar.hidden = true;
+      prompt.userChoice.then(function () { bar.remove(); }, function () {});
     }
+  };
+
+  var ua = navigator.userAgent || '';
+  var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var isSafari = /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|Chrome/.test(ua);
+  var isAndroid = /Android/.test(ua);
+
+  var askForInstruction = function () {
+    go.textContent = 'تمام';
+    go.onclick = dismiss;
+    if (isIOS) {
+      text.textContent = isSafari
+        ? 'من سفاري: المشاركة ← إضافة إلى الشاشة الرئيسية'
+        : 'افتح الموقع في سفاري عشان تثبّت التطبيق';
+    } else if (isAndroid) {
+      text.textContent = 'من كروم: القائمة ⋮ ← تثبيت التطبيق';
+    } else {
+      text.textContent = 'من المتصفح: القائمة ← تثبيت التطبيق';
+    }
+  };
+
+  askForInstruction();
+
+  window.addEventListener('beforeinstallprompt', function (event) {
+    event.preventDefault();
+    deferred = event;
+    text.textContent = 'ثبّت تطبيق CAPITAL على موبايلك';
+    go.textContent = 'ثبّت';
+    go.onclick = install;
   });
 })();
