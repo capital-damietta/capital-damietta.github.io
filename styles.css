@@ -518,3 +518,20 @@ h2.sec-title{
 .unit-next-in{display:flex;flex-wrap:wrap;gap:10px}
 .unit-next-in .btn{min-height:50px;padding:0 22px;font-size:14px}
 @media (max-width:560px){.unit-cta .btn,.unit-next-in .btn{width:100%}}
+
+/* per-area ask link */
+.area-head{flex-wrap:wrap}
+.area-ask{font-family:var(--body);font-weight:600;font-size:12.5px;color:var(--red-soft);
+  text-decoration:none;margin-inline-start:auto;border-block-end:1px solid rgba(239,106,114,.35);padding-block-end:2px}
+.area-ask:hover{color:#fff;border-block-end-color:#fff}
+
+/* how we work */
+.how{padding:var(--sec) 0;background:var(--bg)}
+.how-list{list-style:none;margin:0;padding:0;display:grid;gap:clamp(16px,3vw,22px)}
+@media (min-width:860px){.how-list{grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,26px) clamp(28px,4vw,48px)}}
+.how-list li{display:flex;gap:16px;align-items:flex-start;padding-block-end:clamp(14px,2.6vw,18px);border-block-end:1px solid var(--line)}
+.step-n{flex:none;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;
+  border:1px solid var(--line-2);font-family:var(--display);font-weight:700;font-size:13px;color:var(--red-soft);
+  font-variant-numeric:tabular-nums}
+.how-list h3{margin:2px 0 6px;font-family:var(--display);font-weight:700;font-size:clamp(15px,3.4vw,17px);color:#fff}
+.how-list p{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2);text-wrap:pretty}
