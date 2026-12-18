@@ -575,7 +575,11 @@ h2.sec-title{
   background:linear-gradient(90deg,rgba(255,255,255,0),rgba(239,106,114,.5),rgba(255,255,255,0))}
 .hero-plain .hero-veil,.hero-plain .hero-fade{display:none}
 .hero-plain{align-items:center}
-.hero-plain .hero-in{padding-block:clamp(110px,24vw,160px) clamp(64px,13vw,104px)}
-.hero-plain .hero-mark{display:none}
+.hero-plain .hero-in{padding-block:clamp(104px,22vw,150px) clamp(60px,12vw,96px);align-items:center;text-align:center}
+.hero-plain .hero-mark{display:block;height:clamp(84px,21vw,124px);width:auto;margin:0 auto clamp(26px,5.4vw,38px);filter:drop-shadow(0 14px 34px rgba(0,0,0,.65))}
+.hero-plain h1{max-width:16ch;margin-inline:auto}
+.hero-plain .hero-sub{margin-inline:auto}
+.hero-plain .hero-cta{margin-inline:auto}
+.hero-plain .hero-scroll{inset-inline:0;margin-inline:auto;text-align:center}
 .hero-plain h1{max-width:15ch}
 .hero-plain .hero-sub{color:rgba(255,255,255,.62)}

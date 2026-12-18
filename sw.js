@@ -1,4 +1,4 @@
-const CACHE='capital-shell-v9';
+const CACHE='capital-shell-v10';
 self.addEventListener('install',()=>{self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(self.clients.claim())});
 self.addEventListener('fetch',e=>{
