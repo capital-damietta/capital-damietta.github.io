@@ -24,7 +24,7 @@
 <link rel="preload" href="./photos/hero.webp" as="image" type="image/webp">
 <link rel="preload" href="./fonts/plexar-400-ar.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="./fonts/almarai-800-ar.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./styles.css?v=14">
+<link rel="stylesheet" href="./styles.css?v=15">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"RealEstateAgent","@id":"#business","name":"CAPITAL Real Estate Investments","alternateName":"CAPITAL","description":"بيع وحدات سكنية وتجارية وإدارية في دمياط الجديدة والعاصمة الإدارية، مع تقسيط حتى 8 سنين. التواصل مباشر على واتساب.","telephone":"+201092875781","areaServed":[{"@type":"City","name":"دمياط الجديدة","address":{"@type":"PostalAddress","addressCountry":"EG"}},{"@type":"City","name":"العاصمة الإدارية","address":{"@type":"PostalAddress","addressCountry":"EG"}}],"knowsLanguage":["ar","en"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"الخدمات","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"بيع وحدات سكنية"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"بيع وحدات تجارية"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"بيع وحدات إدارية"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"تقسيط حتى 8 سنين"}}]},"url":"https://capital-damietta.github.io/","image":"https://capital-damietta.github.io/brand/brand-cover.jpg","logo":"https://capital-damietta.github.io/brand/logo-white.png"},{"@type":"WebSite","@id":"#website","name":"CAPITAL – دمياط الجديدة","inLanguage":"ar","about":{"@id":"#business"},"url":"https://capital-damietta.github.io/"}]}</script>
 </head><body>
 <a class="skip" href="#units">تخطى إلى الوحدات</a>
@@ -46,6 +46,15 @@
   </div>
   <a class="hero-scroll" href="#units" aria-label="انزل للوحدات"><span>الوحدات</span></a>
 </section>
+
+<nav class="areas" aria-label="المناطق"><div class="wrap areas-in">
+  <p class="areas-label">اختار المنطقة</p>
+  <div class="areas-tabs" role="tablist" aria-label="مناطق الوحدات">
+    <button class="area-tab" type="button" role="tab" id="tab-mansoura" data-area="mansoura" aria-selected="false" aria-controls="area-mansoura" tabindex="-1">المنصورة الجديدة</button>
+    <button class="area-tab is-active" type="button" role="tab" id="tab-damietta" data-area="damietta" aria-selected="true" aria-controls="area-damietta">دمياط الجديدة</button>
+    <button class="area-tab" type="button" role="tab" id="tab-capital" data-area="capital" aria-selected="false" aria-controls="area-capital" tabindex="-1">العاصمة الإدارية</button>
+  </div>
+</div></nav>
 
 <section class="stats" aria-label="أرقام سريعة"><div class="stats-panel">
   <div><b dir="ltr">9</b><span>وحدات معروضة</span></div>
@@ -76,26 +85,10 @@
     <button class="chip" type="button" data-filter="مشروع" aria-pressed="false">مشاريع</button>
     <span class="chips-count" aria-live="polite">كل الوحدات (9)</span>
   </div>
-  <div class="grid">
-    <article class="card" id="unit-1" data-kind="محل" data-reveal>
-      <a class="card-media" href="https://wa.me/201092875781?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Ehab%20Taha%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%84%20R7%20%E2%80%94%20%D8%A3%D9%88%D9%84%20%D9%85%D9%88%D9%84%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D9%87%D8%A7%20%D9%88%D8%B3%D8%B9%D8%B1%D9%87%D8%A7%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A." aria-label="اسأل عن مول R7 — أول مول في العاصمة على واتساب"><picture><source type="image/webp" srcset="./photos/card-1.webp"><img src="./photos/card-1.jpg" alt="مول R7 في العاصمة الإدارية — صورة من إعلان إيهاب" width="590" height="443" loading="lazy" decoding="async"></picture><span class="badge">محل</span></a>
-      <div class="card-body">
-        <div class="card-price">
-          <p class="price na">السعر والمساحة غير معلنين</p>
-          
-        </div>
-        <h3>مول R7 — أول مول في العاصمة</h3>
-        <p class="place">العاصمة الإدارية</p>
-        <p class="terms">مقدم 10% وتقسيط 6 سنين</p>
-        <ul class="meta"><li>استلام فوري</li><li>أكبر مول في مركز خدمات R7</li><li>بين جامعة السويدي والجامعة البريطانية و3 مدارس دولية</li></ul>
-        <div class="card-actions">
-          <a class="card-link" href="https://wa.me/201092875781?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Ehab%20Taha%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%84%20R7%20%E2%80%94%20%D8%A3%D9%88%D9%84%20%D9%85%D9%88%D9%84%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D9%87%D8%A7%20%D9%88%D8%B3%D8%B9%D8%B1%D9%87%D8%A7%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A.">اسأل عن الوحدة <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6m0 0 5-5m-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <button class="copy-btn" type="button" data-copy="unit-1" aria-label="انسخ رابط الوحدة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.6 13.4a3.6 3.6 0 0 0 5.1 0l2.8-2.8a3.6 3.6 0 0 0-5.1-5.1L12 6.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M13.4 10.6a3.6 3.6 0 0 0-5.1 0l-2.8 2.8a3.6 3.6 0 0 0 5.1 5.1L12 17.1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="copy-txt">رابط</span></button>
-        </div>
-        <p class="fine">الصورة من إعلان إيهاب، والتفاصيل زي ما هي في إعلانه.</p>
-      </div>
-    </article>
-    <article class="card" id="unit-2" data-kind="محل" data-reveal>
+  <div class="area-panel" id="area-damietta" role="tabpanel" aria-labelledby="tab-damietta" data-area="damietta">
+    <p class="area-head"><span>دمياط الجديدة</span><b>8 وحدات</b></p>
+    <div class="grid">
+<article class="card" id="unit-2" data-kind="محل" data-reveal>
       <a class="card-media" href="https://wa.me/201092875781?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Ehab%20Taha%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%B3%D9%8A%D8%AA%D9%8A%20%D8%B3%D9%86%D8%AA%D8%B1%20%E2%80%94%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D9%87%D8%A7%20%D9%88%D8%B3%D8%B9%D8%B1%D9%87%D8%A7%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A." aria-label="اسأل عن سيتي سنتر — شارع الاستاد الرئيسي على واتساب"><picture><source type="image/webp" srcset="./photos/card-2.webp"><img src="./photos/card-2.jpg" alt="موقع سيتي سنتر على شارع الاستاد بدمياط الجديدة — صورة من إعلان إيهاب" width="590" height="443" loading="lazy" decoding="async"></picture><span class="badge">محل</span></a>
       <div class="card-body">
         <div class="card-price">
@@ -113,7 +106,7 @@
         <p class="fine">الصورة من إعلان إيهاب، والتفاصيل زي ما هي في إعلانه.</p>
       </div>
     </article>
-    <article class="card" id="unit-3" data-kind="شقة" data-reveal>
+<article class="card" id="unit-3" data-kind="شقة" data-reveal>
       <a class="card-media" href="https://wa.me/201092875781?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Ehab%20Taha%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%B4%D9%82%D8%A9%20165%20%D9%85%C2%B2%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D9%87%D8%A7%20%D9%88%D8%B3%D8%B9%D8%B1%D9%87%D8%A7%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A." aria-label="اسأل عن شقة 165 م² في القرية الذكية على واتساب"><picture><source type="image/webp" srcset="./photos/card-3.webp"><img src="./photos/card-3.jpg" alt="إطلالة على البحر من شقة القرية الذكية 165 م² — صورة من إعلان إيهاب" width="464" height="348" loading="lazy" decoding="async"></picture><span class="badge">شقة</span></a>
       <div class="card-body">
         <div class="card-price">
@@ -131,7 +124,7 @@
         <p class="fine">الصورة من إعلان إيهاب، والتفاصيل زي ما هي في إعلانه.</p>
       </div>
     </article>
-    <article class="card" id="unit-4" data-kind="مكتب" data-reveal>
+<article class="card" id="unit-4" data-kind="مكتب" data-reveal>
       <a class="card-media" href="https://wa.me/201092875781?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Ehab%20Taha%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%2040%20%D9%85%C2%B2%20%E2%80%94%20%D8%A2%D8%AE%D8%B1%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%B5%D8%B9%D9%8A%D8%AF%D9%8A%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D9%87%D8%A7%20%D9%88%D8%B3%D8%B9%D8%B1%D9%87%D8%A7%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A." aria-label="اسأل عن مكتب إداري 40 م² — آخر شارع الصعيدي القديم على واتساب"><picture><source type="image/webp" srcset="./photos/card-4.webp"><img src="./photos/card-4.jpg" alt="مكتب 40 م² آخر شارع الصعيدي القديم — صورة من إعلان إيهاب" width="443" height="332" loading="lazy" decoding="async"></picture><span class="badge">مكتب</span></a>
       <div class="card-body">
         <div class="card-price">
@@ -149,7 +142,7 @@
         <p class="fine">الصورة من إعلان إيهاب، والتفاصيل زي ما هي في إعلانه.</p>
       </div>
     </article>
-    <article class="card" id="unit-5" data-kind="مشروع" data-reveal>
+<article class="card" id="unit-5" data-kind="مشروع" data-reveal>
       <div class="card-flat"><span class="badge">مشروع</span><span class="word">مشروع</span></div>
       <div class="card-body">
         <div class="card-price">
@@ -167,7 +160,7 @@
         
       </div>
     </article>
-    <article class="card" id="unit-6" data-kind="شقة" data-reveal>
+<article class="card" id="unit-6" data-kind="شقة" data-reveal>
       <a class="card-media" href="https://wa.me/201092875781?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Ehab%20Taha%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%B4%D9%82%D8%A9%20170%20%D9%85%C2%B2%20%E2%80%94%20%D8%AE%D8%B7%D9%88%D8%A7%D8%AA%20%D9%85%D9%86%20%D9%85%D9%88%D8%B1%D9%8A%D8%A7%20%D9%85%D9%88%D9%84%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D9%87%D8%A7%20%D9%88%D8%B3%D8%B9%D8%B1%D9%87%D8%A7%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A." aria-label="اسأل عن شقة 170 م² — خطوات من موريا مول على واتساب"><picture><source type="image/webp" srcset="./photos/card-6.webp"><img src="./photos/card-6.jpg" alt="عمارة شقة 170 م² قرب موريا مول — صورة من إعلان إيهاب" width="640" height="480" loading="lazy" decoding="async"></picture><span class="badge">شقة</span></a>
       <div class="card-body">
         <div class="card-price">
@@ -185,7 +178,7 @@
         <p class="fine">الصورة من إعلان إيهاب، والتفاصيل زي ما هي في إعلانه.</p>
       </div>
     </article>
-    <article class="card" id="unit-7" data-kind="شقة" data-reveal>
+<article class="card" id="unit-7" data-kind="شقة" data-reveal>
       <a class="card-media" href="https://wa.me/201092875781?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Ehab%20Taha%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%B4%D9%82%D8%A9%20230%20%D9%85%C2%B2%20%E2%80%94%20%D8%B5%D8%A7%D9%81%D9%8A%20200%20%D9%85%C2%B2%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D9%87%D8%A7%20%D9%88%D8%B3%D8%B9%D8%B1%D9%87%D8%A7%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A." aria-label="اسأل عن شقة 230 م² — صافي 200 م² على واتساب"><picture><source type="image/webp" srcset="./photos/card-7.webp"><img src="./photos/card-7.jpg" alt="عمارة شقة 230 م² في دمياط الجديدة — صورة من إعلان إيهاب" width="720" height="539" loading="lazy" decoding="async"></picture><span class="badge">شقة</span></a>
       <div class="card-body">
         <div class="card-price">
@@ -203,7 +196,7 @@
         <p class="fine">الصورة من إعلان إيهاب، والتفاصيل زي ما هي في إعلانه.</p>
       </div>
     </article>
-    <article class="card" id="unit-8" data-kind="شقة" data-reveal>
+<article class="card" id="unit-8" data-kind="شقة" data-reveal>
       <a class="card-media" href="https://wa.me/201092875781?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Ehab%20Taha%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%B4%D9%82%D8%A9%20260%20%D9%85%C2%B2%20%E2%80%94%20%D8%B1%D8%A7%D8%B3%20%D9%88%D8%AF%D9%8A%D9%84%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D9%87%D8%A7%20%D9%88%D8%B3%D8%B9%D8%B1%D9%87%D8%A7%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A." aria-label="اسأل عن شقة 260 م² — راس وديل على واتساب"><picture><source type="image/webp" srcset="./photos/card-8.webp"><img src="./photos/card-8.jpg" alt="عمارة شقة 260 م² راس وديل — صورة من إعلان إيهاب" width="526" height="395" loading="lazy" decoding="async"></picture><span class="badge">شقة</span></a>
       <div class="card-body">
         <div class="card-price">
@@ -221,7 +214,7 @@
         <p class="fine">الصورة من إعلان إيهاب، والتفاصيل زي ما هي في إعلانه.</p>
       </div>
     </article>
-    <article class="card" id="unit-9" data-kind="مكتب" data-reveal>
+<article class="card" id="unit-9" data-kind="مكتب" data-reveal>
       <div class="card-flat"><span class="badge">مكتب</span><span class="word">مكتب</span></div>
       <div class="card-body">
         <div class="card-price">
@@ -240,6 +233,38 @@
       </div>
     </article>
   </div>
+  </div>
+  <div class="area-panel" id="area-capital" role="tabpanel" aria-labelledby="tab-capital" data-area="capital">
+    <p class="area-head"><span>العاصمة الإدارية</span><b>وحدة واحدة</b></p>
+    <div class="grid">
+<article class="card" id="unit-1" data-kind="محل" data-reveal>
+      <a class="card-media" href="https://wa.me/201092875781?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Ehab%20Taha%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%84%20R7%20%E2%80%94%20%D8%A3%D9%88%D9%84%20%D9%85%D9%88%D9%84%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D9%87%D8%A7%20%D9%88%D8%B3%D8%B9%D8%B1%D9%87%D8%A7%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A." aria-label="اسأل عن مول R7 — أول مول في العاصمة على واتساب"><picture><source type="image/webp" srcset="./photos/card-1.webp"><img src="./photos/card-1.jpg" alt="مول R7 في العاصمة الإدارية — صورة من إعلان إيهاب" width="590" height="443" loading="lazy" decoding="async"></picture><span class="badge">محل</span></a>
+      <div class="card-body">
+        <div class="card-price">
+          <p class="price na">السعر والمساحة غير معلنين</p>
+          
+        </div>
+        <h3>مول R7 — أول مول في العاصمة</h3>
+        <p class="place">العاصمة الإدارية</p>
+        <p class="terms">مقدم 10% وتقسيط 6 سنين</p>
+        <ul class="meta"><li>استلام فوري</li><li>أكبر مول في مركز خدمات R7</li><li>بين جامعة السويدي والجامعة البريطانية و3 مدارس دولية</li></ul>
+        <div class="card-actions">
+          <a class="card-link" href="https://wa.me/201092875781?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Ehab%20Taha%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%84%20R7%20%E2%80%94%20%D8%A3%D9%88%D9%84%20%D9%85%D9%88%D9%84%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%D9%87%D8%A7%20%D9%88%D8%B3%D8%B9%D8%B1%D9%87%D8%A7%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A.">اسأل عن الوحدة <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H6m0 0 5-5m-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <button class="copy-btn" type="button" data-copy="unit-1" aria-label="انسخ رابط الوحدة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.6 13.4a3.6 3.6 0 0 0 5.1 0l2.8-2.8a3.6 3.6 0 0 0-5.1-5.1L12 6.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M13.4 10.6a3.6 3.6 0 0 0-5.1 0l-2.8 2.8a3.6 3.6 0 0 0 5.1 5.1L12 17.1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="copy-txt">رابط</span></button>
+        </div>
+        <p class="fine">الصورة من إعلان إيهاب، والتفاصيل زي ما هي في إعلانه.</p>
+      </div>
+    </article>
+  </div>
+  </div>
+  <div class="area-panel" id="area-mansoura" role="tabpanel" aria-labelledby="tab-mansoura" data-area="mansoura">
+    <p class="area-head"><span>المنصورة الجديدة</span><b>لسه</b></p>
+    <div class="area-empty">
+      <p class="area-empty-title">الوحدات في المنصورة الجديدة لسه بتتجهز.</p>
+      <p class="area-empty-note">لو بتدور على وحدة هناك، ابعت على واتساب وقول لإيهاب هو عايز إيه بالظبط، وأول ما تتنزل هتظهر هنا.</p>
+      <a class="btn btn-line area-empty-btn" href="https://wa.me/201092875781?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Ehab%20Taha%D8%8C%20%D8%A8%D8%AF%D9%88%D8%B1%20%D8%B9%D9%84%D9%89%20%D9%88%D8%AD%D8%AF%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9."><span>اسأل على المنصورة الجديدة</span></a>
+    </div>
+  </div></div>
 </div></section>
 
 <section class="band" aria-label="أرقام الوحدات"><div class="wrap band-in">

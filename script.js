@@ -37,11 +37,16 @@
 
   /* ---- unit filters: everything shows by default ---- */
   var chips = document.querySelector('.chips');
-  var cards = Array.prototype.slice.call(document.querySelectorAll('.grid > .card'));
+  var currentCards = function () {
+    var scope = document.querySelector('.area-panel.is-active') || document;
+    return Array.prototype.slice.call(scope.querySelectorAll('.grid > .card'));
+  };
+  var cards = currentCards();
   var countEl = document.querySelector('.chips-count');
   if (chips && cards.length) {
     var buttons = Array.prototype.slice.call(chips.querySelectorAll('.chip'));
     var apply = function (kind) {
+      var cards = currentCards();
       var shown = 0;
       cards.forEach(function (card) {
         var match = kind === 'all' || card.getAttribute('data-kind') === kind;
@@ -86,6 +91,52 @@
         + '(من موقع CAPITAL)';
       window.open('https://wa.me/201092875781?text=' + encodeURIComponent(text), '_blank', 'noopener');
     });
+  }
+
+
+  /* ---- area switcher ---- */
+  var areaTabs = Array.prototype.slice.call(document.querySelectorAll('.area-tab'));
+  var areaPanels = Array.prototype.slice.call(document.querySelectorAll('.area-panel'));
+  var selectArea = function (name) {
+    areaTabs.forEach(function (tab) {
+      var on = tab.getAttribute('data-area') === name;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-selected', String(on));
+      tab.tabIndex = on ? 0 : -1;
+    });
+    areaPanels.forEach(function (panel) {
+      panel.classList.toggle('is-active', panel.getAttribute('data-area') === name);
+    });
+    var all = document.querySelector('.chips [data-filter="all"]');
+    if (all) { all.click(); }
+  };
+  if (areaTabs.length) {
+    areaTabs.forEach(function (tab) {
+      tab.addEventListener('click', function () { selectArea(tab.getAttribute('data-area')); });
+      tab.addEventListener('keydown', function (event) {
+        var i = areaTabs.indexOf(tab);
+        if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+          event.preventDefault();
+          var next = areaTabs[(i + (event.key === 'ArrowRight' ? 1 : -1) + areaTabs.length) % areaTabs.length];
+          next.focus(); selectArea(next.getAttribute('data-area'));
+        }
+      });
+    });
+    selectArea('damietta');
+    /* a link to a unit in another area opens that area first */
+    var revealAreaForHash = function () {
+      var id = window.location.hash.slice(1);
+      if (!id) { return; }
+      var el = document.getElementById(id);
+      if (!el) { return; }
+      var panel = el.closest ? el.closest('.area-panel') : null;
+      if (panel && !panel.classList.contains('is-active')) {
+        selectArea(panel.getAttribute('data-area'));
+        el.scrollIntoView({ block: 'center' });
+      }
+    };
+    revealAreaForHash();
+    window.addEventListener('hashchange', revealAreaForHash);
   }
 
   /* ---- per-unit link ---- */
