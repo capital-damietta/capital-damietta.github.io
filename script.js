@@ -365,8 +365,8 @@ if('serviceWorker' in navigator && location.protocol.startsWith('http')){
 
   if (isIOS) {
     text.textContent = isSafari
-      ? 'ثبّت تطبيق CAPITAL: اضغط زر المشاركة فوق، وبعدين «إضافة إلى الشاشة الرئيسية».'
-      : 'ثبّت تطبيق CAPITAL: افتح الموقع في سفاري، وبعدين «إضافة إلى الشاشة الرئيسية».';
+      ? 'من سفاري: المشاركة ← إضافة إلى الشاشة الرئيسية'
+      : 'افتح الموقع في سفاري عشان تثبّت التطبيق';
     go.textContent = 'تمام';
     go.addEventListener('click', dismiss);
     show();

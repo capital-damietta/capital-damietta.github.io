@@ -609,11 +609,11 @@ section[id],form[id]{scroll-margin-top:74px}
 .install-in{display:flex;align-items:center;gap:12px;padding:11px 13px;
   border:1px solid rgba(239,106,114,.42);border-radius:14px;
   background:linear-gradient(180deg,rgba(190,26,34,.18) 0%,rgba(12,12,14,.9) 100%)}
-.install-text{margin:0;flex:1 1 auto;font-size:12.5px;line-height:1.6;color:#fff}
+.install-text{margin:0;flex:1 1 auto;font-size:12.5px;line-height:1.55;color:#fff;text-wrap:balance}
 .install-actions{flex:none;display:inline-flex;align-items:center;gap:6px}
 .install-go{min-height:34px;padding:0 14px;border:0;border-radius:999px;background:var(--red);
   color:#fff;font-family:var(--body);font-size:12.5px;font-weight:700;cursor:pointer}
 .install-go:active{transform:translateY(1px)}
-.install-close{width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;
+.install-close{width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;
   border:0;border-radius:50%;background:transparent;color:rgba(255,255,255,.55);font-size:18px;line-height:1;cursor:pointer}
 .install-close:hover{color:#fff;background:rgba(255,255,255,.08)}
