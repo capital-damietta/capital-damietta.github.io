@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "كابيتال – دمياط الجديدة",
+  "short_name": "كابيتال",
+  "description": "وحدات ومحلات للبيع في دمياط الجديدة والعاصمة مع Ehab Taha.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0c0c0e",
+  "background_color": "#08080a",
+  "icons": [
+    {"src": "./brand/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "./brand/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
