@@ -312,6 +312,17 @@ h2.sec-title{
   .band-nums{border-block-start:0;padding-block-start:0;padding-block-end:4px}
 }
 
+/* ---------- trust ---------- */
+.trust{padding:var(--sec) 0;background:var(--bg-2);border-block:1px solid var(--line)}
+.trust .sec-title{margin-block-end:clamp(26px,4.6vw,40px)}
+.points{list-style:none;margin:0;padding:0;display:grid;gap:clamp(18px,3vw,28px)}
+@media (min-width:860px){.points{grid-template-columns:1fr 1fr;gap:30px 56px}}
+.points li{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;
+  padding-block-start:18px;border-block-start:1px solid var(--line)}
+.points .num{font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.12em;color:var(--text-3);
+  padding-block-start:3px;font-variant-numeric:tabular-nums}
+.points p{margin:0;font-size:15.5px;line-height:1.85;color:var(--text-2);text-wrap:pretty}
+
 /* ---------- area ---------- */
 .area{padding:var(--sec) 0}
 .area-in{display:grid;gap:clamp(30px,5vw,60px);align-items:center}
