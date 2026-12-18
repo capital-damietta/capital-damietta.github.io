@@ -565,3 +565,15 @@ h2.sec-title{
 /* tighten the gap the empty panels leave behind */
 .area-panel .area-empty{margin-bottom:0}
 .units .area-panel:last-child .area-empty{margin-bottom:0}
+
+/* typographic hero, no photo */
+.hero-plain{background:
+  radial-gradient(120% 90% at 88% 108%, rgba(190,26,34,.55) 0%, rgba(120,16,22,.22) 38%, rgba(8,8,10,0) 68%),
+  radial-gradient(90% 70% at 10% -10%, rgba(255,255,255,.06) 0%, rgba(8,8,10,0) 60%),
+  linear-gradient(180deg,#0b0b0d 0%,#08080a 60%,var(--bg) 100%)}
+.hero-plain::after{content:"";position:absolute;inset-block-start:0;inset-inline:0;height:1px;
+  background:linear-gradient(90deg,rgba(255,255,255,0),rgba(239,106,114,.5),rgba(255,255,255,0))}
+.hero-plain .hero-veil,.hero-plain .hero-fade{display:none}
+.hero-plain .hero-in{padding-block-start:clamp(120px,26vw,180px)}
+.hero-plain h1{max-width:15ch}
+.hero-plain .hero-sub{color:rgba(255,255,255,.62)}

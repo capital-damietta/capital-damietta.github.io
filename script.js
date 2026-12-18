@@ -107,7 +107,7 @@
       var nameEl = document.getElementById('view-name');
       var phoneEl = document.getElementById('view-phone');
       var areaEl = document.getElementById('view-area');
-      var dayEl = document.getElementById('view-day');
+      var dayPick = viewing.querySelector('input[name="day"]:checked');
       var slotEl = document.getElementById('view-slot');
       var name = (nameEl && nameEl.value || '').trim();
       var phone = (phoneEl && phoneEl.value || '').replace(/[^0-9+]/g, '');
@@ -115,9 +115,15 @@
       var area = areaEl ? areaEl.value : '';
       var slot = slotEl ? slotEl.value : '';
       var day = '';
-      if (dayEl && dayEl.value) {
-        var parts = dayEl.value.split('-');
-        day = parts.length === 3 ? (parts[2] + '/' + parts[1] + '/' + parts[0]) : dayEl.value;
+      if (dayPick) {
+        var offset = parseInt(dayPick.value, 10) || 0;
+        var when = new Date();
+        when.setDate(when.getDate() + offset);
+        try {
+          day = when.toLocaleDateString('ar-EG', { weekday: 'long', day: 'numeric', month: 'long' });
+        } catch (e) {
+          day = when.getDate() + '/' + (when.getMonth() + 1) + '/' + when.getFullYear();
+        }
       }
       event.preventDefault();
       var text = 'السلام عليكم Ehab Taha،\n'
