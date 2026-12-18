@@ -24,7 +24,7 @@
 <link rel="preload" href="./photos/hero.webp" as="image" type="image/webp">
 <link rel="preload" href="./fonts/plexar-400-ar.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="./fonts/almarai-800-ar.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./styles.css?v=23">
+<link rel="stylesheet" href="./styles.css?v=24">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"RealEstateAgent","@id":"#business","name":"CAPITAL Real Estate Investments","alternateName":"CAPITAL","description":"بيع وحدات سكنية وتجارية وإدارية في دمياط الجديدة والعاصمة الإدارية، التواصل مباشر على واتساب.","telephone":"+201092875781","areaServed":[{"@type":"City","name":"دمياط الجديدة","address":{"@type":"PostalAddress","addressCountry":"EG"}},{"@type":"City","name":"العاصمة الإدارية","address":{"@type":"PostalAddress","addressCountry":"EG"}}],"knowsLanguage":["ar","en"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"الخدمات","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"بيع وحدات سكنية"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"بيع وحدات تجارية"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"بيع وحدات إدارية"}}]},"url":"https://capital-damietta.github.io/","image":"https://capital-damietta.github.io/brand/brand-cover.jpg","logo":"https://capital-damietta.github.io/brand/logo-white.png"},{"@type":"WebSite","@id":"#website","name":"CAPITAL – دمياط الجديدة","inLanguage":"ar","about":{"@id":"#business"},"url":"https://capital-damietta.github.io/"}]}</script>
 </head><body>
 <a class="skip" href="#units">تخطى إلى الوحدات</a>
@@ -46,6 +46,43 @@
   </div>
   <a class="hero-scroll" href="#units" aria-label="انزل للوحدات"><span>الوحدات</span></a>
 </section>
+
+<section class="lead-top" aria-label="سيب بياناتك"><div class="wrap">
+<form class="lead" id="lead" action="https://wa.me/201092875781" method="get" target="_blank">
+    <p class="office-kicker">سيب بياناتك</p>
+    <p class="lead-lead">اكتب اسمك ورقمك واللي بتدور عليه. الرسالة بتوصل لإيهاب على واتساب على طول.</p>
+    <div class="lead-fields">
+      <label class="field"><span>الاسم</span><input type="text" name="name" id="lead-name" autocomplete="name" required minlength="2" placeholder="اسمك"></label>
+      <label class="field"><span>رقم الموبايل</span><input type="tel" name="phone" id="lead-phone" inputmode="tel" autocomplete="tel" dir="ltr" required pattern="[0-9+\s-]{10,16}" placeholder="01xxxxxxxxx"></label>
+      <label class="field"><span>المنطقة</span><select name="area" id="lead-area">
+        <option value="">مش محدد</option>
+        <option>دمياط الجديدة</option>
+        <option>المنصورة الجديدة</option>
+        <option>العاصمة الإدارية</option>
+      </select></label>
+      <label class="field"><span>الميزانية</span><select name="budget" id="lead-budget">
+        <option value="">مش محدد</option>
+        <option>أقل من 2 مليون</option>
+        <option>2 – 3 مليون</option>
+        <option>3 – 4 مليون</option>
+        <option>أكثر من 4 مليون</option>
+      </select></label>
+    </div>
+    <fieldset class="lead-want">
+      <legend>مهتم بـ</legend>
+      <div class="lead-chips">
+        <label class="pick"><input type="radio" name="want" value="شقة" checked><span>شقة</span></label>
+        <label class="pick"><input type="radio" name="want" value="محل"><span>محل</span></label>
+        <label class="pick"><input type="radio" name="want" value="مكتب"><span>مكتب</span></label>
+        <label class="pick"><input type="radio" name="want" value="استثمار"><span>استثمار</span></label>
+      </div>
+    </fieldset>
+    <div class="lead-foot">
+      <button class="btn btn-accent" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6c-4.6 0-8.3 3.4-8.3 7.6 0 1.6.5 3 1.4 4.2L4 20.4l5.2-1.3c.9.3 1.8.4 2.8.4 4.6 0 8.3-3.4 8.3-7.6S16.6 3.6 12 3.6Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 10.4c.5 1.9 1.9 3.2 3.8 3.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>ابعت البيانات على واتساب</span></button>
+      <p class="lead-note">هيفتح واتساب ورسالتك جاهزة، وتدوس إرسال. ولو واتساب مش متاح، اتصل على <a href="tel:+201092875781">0109 287 5781</a>.</p>
+    </div>
+  </form>
+</div></section>
 
 <nav class="areas" aria-label="المناطق"><div class="wrap areas-in">
   <p class="areas-label">اختار المنطقة</p>
@@ -158,7 +195,7 @@
     <dl class="facts"><div><dt>الموقع</dt><dd>على ساحل البحر المتوسط بطول حوالي 9 كم</dd></div><div><dt>ميناء دمياط</dt><dd>حوالي 4.5 كم</dd></div><div><dt>الجامعات</dt><dd>8 كليات: 5 لجامعة دمياط و3 للأزهر</dd></div><div><dt>المدارس</dt><dd>15 مدرسة حكومية و3 مدارس خاصة</dd></div><div><dt>الصحة</dt><dd>مستشفى 300 سرير ومركزين طبيين</dd></div><div><dt>عدد السكان</dt><dd>حوالي 150 ألف نسمة</dd></div></dl>
     <p class="src">الأرقام منشورة على موقع الهيئة، وممكن تكون أقدم من الوضع الحالي. <a href="http://www.newcities.gov.eg/know_cities/Damietta/(1).aspx" target="_blank" rel="noopener">صفحة دمياط الجديدة على موقع الهيئة</a></p>
   </div>
-  <figure class="area-media" data-reveal><picture><source type="image/webp" srcset="./photos/area.webp"><img src="./photos/area.jpg" alt="شارع وعمارات في دمياط الجديدة — صورة من إعلان إيهاب" width="464" height="348" loading="lazy" decoding="async"></picture><figcaption>شارع وعمارات في دمياط الجديدة — من إعلان إيهاب</figcaption></figure>
+  
 </div></section>
 
 
@@ -206,40 +243,7 @@
       <a class="btn btn-line" href="tel:+201092875781"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.8 9.4 3l1.7 3.6-1.8 1.5c.7 1.7 2 3 3.7 3.7l1.5-1.8L18 11.7l-.8 2.4c-.2.7-.9 1.1-1.6 1-4.7-.6-8.4-4.3-9-9-.1-.7.3-1.4 1-1.6Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>اتصال</span></a>
     </div>
   </div>
-  <form class="lead" id="lead" action="https://wa.me/201092875781" method="get" target="_blank">
-    <p class="office-kicker">سيب بياناتك</p>
-    <p class="lead-lead">اكتب اسمك ورقمك واللي بتدور عليه. الرسالة بتوصل لإيهاب على واتساب على طول.</p>
-    <div class="lead-fields">
-      <label class="field"><span>الاسم</span><input type="text" name="name" id="lead-name" autocomplete="name" required minlength="2" placeholder="اسمك"></label>
-      <label class="field"><span>رقم الموبايل</span><input type="tel" name="phone" id="lead-phone" inputmode="tel" autocomplete="tel" dir="ltr" required pattern="[0-9+\s-]{10,16}" placeholder="01xxxxxxxxx"></label>
-      <label class="field"><span>المنطقة</span><select name="area" id="lead-area">
-        <option value="">مش محدد</option>
-        <option>دمياط الجديدة</option>
-        <option>المنصورة الجديدة</option>
-        <option>العاصمة الإدارية</option>
-      </select></label>
-      <label class="field"><span>الميزانية</span><select name="budget" id="lead-budget">
-        <option value="">مش محدد</option>
-        <option>أقل من 2 مليون</option>
-        <option>2 – 3 مليون</option>
-        <option>3 – 4 مليون</option>
-        <option>أكثر من 4 مليون</option>
-      </select></label>
-    </div>
-    <fieldset class="lead-want">
-      <legend>مهتم بـ</legend>
-      <div class="lead-chips">
-        <label class="pick"><input type="radio" name="want" value="شقة" checked><span>شقة</span></label>
-        <label class="pick"><input type="radio" name="want" value="محل"><span>محل</span></label>
-        <label class="pick"><input type="radio" name="want" value="مكتب"><span>مكتب</span></label>
-        <label class="pick"><input type="radio" name="want" value="استثمار"><span>استثمار</span></label>
-      </div>
-    </fieldset>
-    <div class="lead-foot">
-      <button class="btn btn-accent" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6c-4.6 0-8.3 3.4-8.3 7.6 0 1.6.5 3 1.4 4.2L4 20.4l5.2-1.3c.9.3 1.8.4 2.8.4 4.6 0 8.3-3.4 8.3-7.6S16.6 3.6 12 3.6Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 10.4c.5 1.9 1.9 3.2 3.8 3.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>ابعت البيانات على واتساب</span></button>
-      <p class="lead-note">هيفتح واتساب ورسالتك جاهزة، وتدوس إرسال. ولو واتساب مش متاح، اتصل على <a href="tel:+201092875781">0109 287 5781</a>.</p>
-    </div>
-  </form>
+  
 
   <form class="lead lead-view" id="viewing" action="https://wa.me/201092875781" method="get" target="_blank">
     <p class="office-kicker">احجز معاينة</p>
@@ -276,5 +280,5 @@
   <img class="foot-logo" src="./brand/logo-white.png" alt="CAPITAL" width="110" height="15" loading="lazy">
   <p>الوحدات والأسعار مكتوبة زي ما إيهاب معلنها، والصور من إعلاناته. كل رقم بيتأكد مع إيهاب قبل أي اتفاق.</p>
 </div></footer>
-<script src="./script.js?v=23" defer></script>
+<script src="./script.js?v=24" defer></script>
 </body></html>

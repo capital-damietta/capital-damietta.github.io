@@ -553,3 +553,6 @@ h2.sec-title{
 .field select:focus{outline:none;border-color:var(--red-soft);background-color:rgba(255,255,255,.055)}
 .field select option{background:#12100f;color:#fff}
 .lead-view{margin-top:clamp(26px,5vw,40px)}
+/* lead form at the top, right under the hero */
+.lead-top{padding:clamp(26px,5vw,44px) 0 0;background:var(--bg)}
+.lead-top .lead{margin-top:0}
