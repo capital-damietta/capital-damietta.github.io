@@ -194,3 +194,70 @@ a{color:inherit;text-decoration:none}
 /* card top row: price first, area beside it */
 .card-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .size{font-size:13px;font-weight:600;color:#5c5754;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* ============ DARK PALETTE (units, trust, area) ============ */
+:root{
+  --d-bg:#0a0a0b; --d-surface:#141418; --d-surface-2:#101014; --d-line:rgba(255,255,255,.11);
+  --d-text:#f3f0ea; --d-muted:rgba(243,240,234,.66); --d-muted-2:rgba(243,240,234,.46);
+  --d-red:#f2565f;
+}
+body{background:var(--d-bg);color:var(--d-text)}
+::selection{background:var(--d-red);color:#0a0a0b}
+.hdr{background:rgba(10,10,11,.92)}
+
+/* statement */
+.statement{background:transparent}
+.statement p{color:var(--d-text)}
+.statement em{color:var(--d-red)}
+.statement .kicker{color:var(--d-muted-2)}
+
+/* units */
+.units{background:transparent}
+.sec-head{border-block-end:1px solid var(--d-line)}
+.sec-head h2{color:var(--d-text)}
+.count{color:var(--d-muted-2)}
+.note{color:var(--d-muted)}
+.kicker{color:var(--d-muted-2)}
+.kicker::before{background:var(--d-red)}
+
+.card{background:linear-gradient(180deg,#16161b 0%,#111114 100%);
+  border:1px solid rgba(255,255,255,.07);overflow:hidden}
+.card-media{aspect-ratio:4/3}
+.card-body{padding:18px 18px 20px}
+.badge{background:rgba(10,10,11,.82);color:#fff;border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(6px)}
+.price{color:var(--d-text)}
+.price span{color:var(--d-muted-2)}
+.price.na{color:rgba(243,240,234,.8)}
+.card h3{color:var(--d-text)}
+.size{font-size:15px;font-weight:600;color:var(--d-text);letter-spacing:.01em}
+.place{color:var(--d-muted-2)}
+.terms{color:var(--d-red)}
+.meta{color:var(--d-muted)}
+.meta li::before{background:rgba(255,255,255,.28)}
+.card-link{color:var(--d-red);border-block-end:1px solid rgba(242,86,95,.45)}
+.card-link:hover{color:#fff;border-color:#fff}
+.fine{color:rgba(243,240,234,.36)}
+.card-flat{background:linear-gradient(180deg,#191920 0%,#131317 100%);border-block-end:1px solid rgba(255,255,255,.07)}
+.card-flat .word{color:rgba(243,240,234,.22)}
+
+/* trust */
+.trust{background:var(--d-surface-2);border-block:1px solid rgba(255,255,255,.06)}
+.trust h2{color:var(--d-text)}
+.points li{border-block-start:1px solid var(--d-line)}
+.points .num{color:var(--d-red)}
+.points p{color:var(--d-muted)}
+
+/* area */
+.area{background:transparent}
+.area h2{color:var(--d-text)}
+.area-lead{color:var(--d-muted)}
+.facts>div{border-block-start:1px solid var(--d-line)}
+.facts dt{color:var(--d-muted-2)}
+.facts dd{color:var(--d-text)}
+.src{color:rgba(243,240,234,.4)}
+.src a{color:var(--d-red);border-block-end:1px solid rgba(242,86,95,.4)}
+.area-media img{border:1px solid rgba(255,255,255,.08)}
+
+/* contact: keep it the deepest block */
+.contact{background:#08080a;border-block-start:1px solid rgba(255,255,255,.06)}
+.foot{background:#060607}
