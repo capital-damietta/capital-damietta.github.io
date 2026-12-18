@@ -305,7 +305,7 @@ h2.sec-title{
   letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:var(--text)}
 .band-nums span{font-size:12px;color:var(--text-3);line-height:1.4}
 .band-note{margin:clamp(22px,4vw,32px) 0 0;font-size:13.5px;line-height:1.9;color:var(--text-2)}
-.band-note a{color:var(--text);border-block-end:1px solid rgba(255,255,255,.42);padding-block-end:2px;transition:border-color .25s}
+.band-note a{color:var(--text);border-block-end:1px solid rgba(255,255,255,.42);padding-block-end:2px;transition:border-color .25s;white-space:nowrap}
 .band-note a:hover{border-color:var(--red-soft)}
 @media (min-width:900px){
   .band-grid{grid-template-columns:1fr 1.02fr;align-items:end;gap:clamp(30px,5vw,64px)}
