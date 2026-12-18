@@ -84,15 +84,53 @@
       var want = wantEl ? wantEl.value : '';
       if (name.length < 2 || phone.replace(/\D/g, '').length < 10) { return; }
       event.preventDefault();
+      var areaEl = document.getElementById('lead-area');
+      var budgetEl = document.getElementById('lead-budget');
+      var area = areaEl ? areaEl.value : '';
+      var budget = budgetEl ? budgetEl.value : '';
       var text = 'السلام عليكم Ehab Taha،\n'
         + 'أنا ' + name + '.\n'
         + 'مهتم بـ: ' + want + '.\n'
+        + (area ? 'المنطقة: ' + area + '.\n' : '')
+        + (budget ? 'الميزانية: ' + budget + '.\n' : '')
         + 'رقمي: ' + phone + '\n'
         + '(من موقع CAPITAL)';
       window.open('https://wa.me/201092875781?text=' + encodeURIComponent(text), '_blank', 'noopener');
     });
   }
 
+
+  /* ---- viewing request: compose a WhatsApp message from the fields ---- */
+  var viewing = document.getElementById('viewing');
+  if (viewing) {
+    viewing.addEventListener('submit', function (event) {
+      var nameEl = document.getElementById('view-name');
+      var phoneEl = document.getElementById('view-phone');
+      var areaEl = document.getElementById('view-area');
+      var dayEl = document.getElementById('view-day');
+      var slotEl = document.getElementById('view-slot');
+      var name = (nameEl && nameEl.value || '').trim();
+      var phone = (phoneEl && phoneEl.value || '').replace(/[^0-9+]/g, '');
+      if (name.length < 2 || phone.replace(/\D/g, '').length < 10) { return; }
+      var area = areaEl ? areaEl.value : '';
+      var slot = slotEl ? slotEl.value : '';
+      var day = '';
+      if (dayEl && dayEl.value) {
+        var parts = dayEl.value.split('-');
+        day = parts.length === 3 ? (parts[2] + '/' + parts[1] + '/' + parts[0]) : dayEl.value;
+      }
+      event.preventDefault();
+      var text = 'السلام عليكم Ehab Taha،\n'
+        + 'عايز أحجز معاينة.\n'
+        + 'أنا ' + name + '.\n'
+        + 'رقمي: ' + phone + '\n'
+        + (area ? 'المنطقة: ' + area + '.\n' : '')
+        + (day ? 'اليوم: ' + day + '.\n' : '')
+        + (slot ? 'الفترة: ' + slot + '.\n' : '')
+        + '(من موقع CAPITAL)';
+      window.open('https://wa.me/201092875781?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    });
+  }
 
   /* ---- area switcher ---- */
   var areaTabs = Array.prototype.slice.call(document.querySelectorAll('.area-tab'));

@@ -543,3 +543,13 @@ h2.sec-title{
 .faq-item{padding-block:clamp(16px,3vw,20px);border-block-end:1px solid var(--line)}
 .faq-item h3{margin:0 0 8px;font-family:var(--display);font-weight:700;font-size:clamp(14.5px,3.3vw,16px);color:#fff;text-wrap:balance}
 .faq-item p{margin:0;font-size:13.5px;line-height:1.85;color:var(--text-2);text-wrap:pretty}
+
+/* selects in the forms */
+.field select{min-height:52px;padding:0 14px;border:1px solid var(--line-2);border-radius:12px;
+  background:rgba(255,255,255,.04);color:#fff;font-family:var(--body);font-size:14px;
+  -webkit-appearance:none;appearance:none;
+  background-image:linear-gradient(45deg,transparent 50%,var(--text-3) 50%),linear-gradient(135deg,var(--text-3) 50%,transparent 50%);
+  background-position:calc(14px) calc(50% - 2px),calc(19px) calc(50% - 2px);background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+.field select:focus{outline:none;border-color:var(--red-soft);background-color:rgba(255,255,255,.055)}
+.field select option{background:#12100f;color:#fff}
+.lead-view{margin-top:clamp(26px,5vw,40px)}
