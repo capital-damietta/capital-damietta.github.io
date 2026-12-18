@@ -24,7 +24,7 @@
 <link rel="preload" href="./photos/hero.webp" as="image" type="image/webp">
 <link rel="preload" href="./fonts/plexar-400-ar.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="./fonts/almarai-800-ar.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./styles.css?v=37">
+<link rel="stylesheet" href="./styles.css?v=38">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"RealEstateAgent","@id":"#business","name":"CAPITAL Real Estate Investments","alternateName":"CAPITAL","description":"بيع وحدات سكنية وتجارية وإدارية في دمياط الجديدة والعاصمة الإدارية، التواصل مباشر على واتساب.","telephone":"+201092875781","areaServed":[{"@type":"City","name":"دمياط الجديدة","address":{"@type":"PostalAddress","addressCountry":"EG"}},{"@type":"City","name":"العاصمة الإدارية","address":{"@type":"PostalAddress","addressCountry":"EG"}}],"knowsLanguage":["ar","en"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"الخدمات","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"بيع وحدات سكنية"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"بيع وحدات تجارية"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"بيع وحدات إدارية"}}]},"url":"https://capital-damietta.github.io/","image":"https://capital-damietta.github.io/brand/brand-cover.jpg","logo":"https://capital-damietta.github.io/brand/logo-white.png"},{"@type":"WebSite","@id":"#website","name":"CAPITAL – دمياط الجديدة","inLanguage":"ar","about":{"@id":"#business"},"url":"https://capital-damietta.github.io/"}]}</script>
 </head><body>
 <a class="skip" href="#units">تخطى إلى الوحدات</a>
@@ -100,7 +100,6 @@
   <p class="quick-label">روابط سريعة</p>
   <ul class="quick-list">
     <li><a href="#units">الوحدات</a></li>
-    <li><a href="#calc">الأسعار</a></li>
     <li><a href="#how">إزاي بنشتغل</a></li>
     <li><a href="#viewing">احجز معاينة</a></li>
     <li><a href="#contact">اتصل</a></li>
@@ -167,48 +166,8 @@
   </div></div>
 </div></section>
 
-<section class="calc" id="calc" aria-label="حاسبة التقسيط"><div class="wrap">
-  <div class="sec-head">
-    <div>
-      <p class="kicker"><b>03</b> الحساب</p>
-      <h2 class="sec-title">احسب القسط بنفسك</h2>
-    </div>
-  </div>
-  <p class="note">حرّك المقدم أو السنين وشوف القسط الشهري على طول. الحساب تقريبي وبسيط، والشروط النهائية بتتحدد مع المكتب.</p>
-  <div class="calc-grid">
-    <form class="calc-form" id="calc-form" novalidate>
-      <label class="field"><span>سعر الوحدة (جنيه)</span><input type="number" id="calc-price" name="price" inputmode="numeric" min="0" step="50000" value="2500000"></label>
-      <label class="field"><span>المقدم (%)</span><input type="number" id="calc-down" name="down" inputmode="numeric" min="0" max="100" step="5" value="10"></label>
-      <label class="field"><span>مدة التقسيط (سنين)</span><input type="number" id="calc-years" name="years" inputmode="numeric" min="1" max="15" step="1" value="6"></label>
-      <label class="field"><span>فائدة سنوية % (اكتب 0 لو بدون فائدة)</span><input type="number" id="calc-rate" name="rate" inputmode="decimal" min="0" max="40" step="0.5" value="0"></label>
-    </form>
-    <div class="calc-out" aria-live="polite">
-      <p class="calc-label">القسط الشهري التقريبي</p>
-      <p class="calc-monthly"><b id="calc-monthly" dir="ltr">31,250</b><span>جنيه</span></p>
-      <dl class="calc-rows">
-        <div><dt>المقدم</dt><dd id="calc-down-amount" dir="ltr">250,000</dd></div>
-        <div><dt>المتبقي بعد المقدم</dt><dd id="calc-financed" dir="ltr">2,250,000</dd></div>
-        <div><dt>إجمالي المدفوع على المدة</dt><dd id="calc-total" dir="ltr">2,250,000</dd></div>
-        <div><dt>عدد الأقساط</dt><dd id="calc-count" dir="ltr">72</dd></div>
-      </dl>
-      <p class="calc-caveat">الحساب تقريبي: مفيش رسوم أو مصاريف إدارية محسوبة، والفايدة لو كتبتها بسيطة على المتبقي. الشروط النهائية من المكتب، وأي رقم هنا مش عرض.</p>
-    </div>
-  </div>
-  <p class="calc-hint">اكتب سعر الوحدة اللي بتفكر فيها. لو سعرها غير معلن على الصفحة، اسأل عليها في الواتساب الأول.</p>
-</div></section>
-
-<section class="area"><div class="wrap area-in">
-  <div>
-    <p class="kicker"><b>04</b> المكان</p>
-    <h2 class="sec-title">دمياط الجديدة</h2>
-    <p class="area-lead">مدينة على ساحل البحر المتوسط، فيها جامعات ومدارس ومستشفى، والأرقام دي منشورة على موقع هيئة المجتمعات العمرانية الجديدة.</p>
-    <dl class="facts"><div><dt>الموقع</dt><dd>على ساحل البحر المتوسط بطول حوالي 9 كم</dd></div><div><dt>ميناء دمياط</dt><dd>حوالي 4.5 كم</dd></div><div><dt>الجامعات</dt><dd>8 كليات: 5 لجامعة دمياط و3 للأزهر</dd></div><div><dt>المدارس</dt><dd>15 مدرسة حكومية و3 مدارس خاصة</dd></div><div><dt>الصحة</dt><dd>مستشفى 300 سرير ومركزين طبيين</dd></div><div><dt>عدد السكان</dt><dd>حوالي 150 ألف نسمة</dd></div></dl>
-    <p class="src">الأرقام منشورة على موقع الهيئة، وممكن تكون أقدم من الوضع الحالي. <a href="http://www.newcities.gov.eg/know_cities/Damietta/(1).aspx" target="_blank" rel="noopener">صفحة دمياط الجديدة على موقع الهيئة</a></p>
-  </div>
-  
-</div></section>
 <section class="trust"><div class="wrap">
-  <p class="kicker"><b>05</b> قبل ما تقرر</p>
+  <p class="kicker"><b>03</b> قبل ما تقرر</p>
   <h2 class="sec-title">ليه تشتري مني</h2>
   <ul class="points">
     <li data-reveal><span class="num">01</span><p>بتشوف الوحدة بنفسك على الأرض قبل ما تدفع أي حاجة.</p></li>
@@ -225,7 +184,7 @@
 <section class="how" id="how" aria-label="إزاي بنشتغل"><div class="wrap">
   <div class="sec-head">
     <div>
-      <p class="kicker"><b>06</b> الخطوات</p>
+      <p class="kicker"><b>04</b> الخطوات</p>
       <h2 class="sec-title">إزاي بنشتغل</h2>
     </div>
   </div>
@@ -237,16 +196,16 @@
 <section class="faq" id="faq" aria-label="أسئلة بتتكرر"><div class="wrap">
   <div class="sec-head">
     <div>
-      <p class="kicker"><b>07</b> أسئلة</p>
+      <p class="kicker"><b>05</b> أسئلة</p>
       <h2 class="sec-title">أسئلة بتتكرر</h2>
     </div>
   </div>
   <p class="note">إجابات على اللي بيتسأل أكتر. أي حاجة بتختلف من وحدة لوحدة مكتوب فيها إن المكتب هو اللي بيأكدها.</p>
-  <div class="faq-list"><div class="faq-item"><h3>المكتب فين؟</h3><p>موريا مول – دمياط الجديدة، الدور الثاني. المكتب شغال 24 ساعة كل يوم.</p></div><div class="faq-item"><h3>الأسعار اللي على الصفحة، دي أسعار نهائية؟</h3><p>كل وحدة معروضة بسعرها ومساحتها زي ما إيهاب معلنها في إعلاناته. اللي مكتوب عليها «غير معلن» يبقى مش معلن، ومش بنحط رقم من عندنا. السعر النهائي وطريقة السداد بيتأكدوا من المكتب.</p></div><div class="faq-item"><h3>في تقسيط؟</h3><p>في وحدات بتتقسيط على سنين. المدة والمقدم بيختلفوا من وحدة لوحدة، وبيتأكدوا من المكتب قبل أي اتفاق. الصفحة مش بتنشر نسبة فايدة ولا مدة من عندها، والحاسبة بتحسب بالأرقام اللي إنت بتكتبها بس.</p></div><div class="faq-item"><h3>أدفع قبل ما أشوف الوحدة؟</h3><p>لأ. بتعاين الوحدة على الأرض في مكانها قبل أي دفع.</p></div><div class="faq-item"><h3>الأوراق والتعاقد؟</h3><p>العقد والورق وطريقة السداد بيتراجعوا مع المكتب قبل التوقيع. أي تفصيلة مش مكتوبة على الصفحة، المكتب هو اللي بيأكدها.</p></div><div class="faq-item"><h3>أنا برة مصر، ينفع أشتري؟</h3><p>كلّم المكتب الأول وقول له إنت فين، ونشوف إيه الممكن في حالتك. ده بيتوقف على الوحدة والورق، ومش بنوعد بحاجة من عندنا.</p></div><div class="faq-item"><h3>الوحدة اللي بدور عليها مش موجودة؟</h3><p>ابعت لإيهاب على واتساب وقول له المنطقة والمساحة والميزانية. الوحدات بتنزل على الصفحة واحدة واحدة زي ما هي معلنة.</p></div><div class="faq-item"><h3>إيه الفرق بين المناطق اللي فوق؟</h3><p>المنصورة الجديدة، دمياط الجديدة، والعاصمة الإدارية. كل منطقة ليها وحداتها لوحدها، والتبويب اللي فوق بيوريك وحدات المنطقة دي بس.</p></div></div>
+  <div class="faq-list"><div class="faq-item"><h3>المكتب فين؟</h3><p>موريا مول – دمياط الجديدة، الدور الثاني. المكتب شغال 24 ساعة كل يوم.</p></div><div class="faq-item"><h3>الأسعار اللي على الصفحة، دي أسعار نهائية؟</h3><p>كل وحدة معروضة بسعرها ومساحتها زي ما إيهاب معلنها في إعلاناته. اللي مكتوب عليها «غير معلن» يبقى مش معلن، ومش بنحط رقم من عندنا. السعر النهائي وطريقة السداد بيتأكدوا من المكتب.</p></div><div class="faq-item"><h3>في تقسيط؟</h3><p>في وحدات بتتقسيط على سنين. المدة والمقدم بيختلفوا من وحدة لوحدة، وبيتأكدوا من المكتب قبل أي اتفاق. الصفحة مش بتنشر نسبة فايدة ولا مدة من عندها.</p></div><div class="faq-item"><h3>أدفع قبل ما أشوف الوحدة؟</h3><p>لأ. بتعاين الوحدة على الأرض في مكانها قبل أي دفع.</p></div><div class="faq-item"><h3>الأوراق والتعاقد؟</h3><p>العقد والورق وطريقة السداد بيتراجعوا مع المكتب قبل التوقيع. أي تفصيلة مش مكتوبة على الصفحة، المكتب هو اللي بيأكدها.</p></div><div class="faq-item"><h3>أنا برة مصر، ينفع أشتري؟</h3><p>كلّم المكتب الأول وقول له إنت فين، ونشوف إيه الممكن في حالتك. ده بيتوقف على الوحدة والورق، ومش بنوعد بحاجة من عندنا.</p></div><div class="faq-item"><h3>الوحدة اللي بدور عليها مش موجودة؟</h3><p>ابعت لإيهاب على واتساب وقول له المنطقة والمساحة والميزانية. الوحدات بتنزل على الصفحة واحدة واحدة زي ما هي معلنة.</p></div><div class="faq-item"><h3>إيه الفرق بين المناطق اللي فوق؟</h3><p>المنصورة الجديدة، دمياط الجديدة، والعاصمة الإدارية. كل منطقة ليها وحداتها لوحدها، والتبويب اللي فوق بيوريك وحدات المنطقة دي بس.</p></div></div>
 </div></section>
 
 <section class="contact" id="contact"><div class="wrap">
-  <p class="kicker"><b>08</b> تواصل</p>
+  <p class="kicker"><b>06</b> تواصل</p>
   <div class="contact-body">
     <div>
       <h2>كلم إيهاب</h2>
@@ -310,5 +269,5 @@
   <img class="foot-logo" src="./brand/logo-white.png" alt="CAPITAL" width="110" height="15" loading="lazy">
   <p>الوحدات والأسعار مكتوبة زي ما إيهاب معلنها، والصور من إعلاناته. كل رقم بيتأكد مع إيهاب قبل أي اتفاق.</p>
 </div></footer>
-<script src="./script.js?v=37" defer></script>
+<script src="./script.js?v=38" defer></script>
 </body></html>

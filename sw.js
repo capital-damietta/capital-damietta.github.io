@@ -1,5 +1,5 @@
 /* CAPITAL — offline shell */
-const VERSION = 'capital-shell-v19';
+const VERSION = 'capital-shell-v20';
 const SHELL = [
   './', './index.html', './styles.css', './script.js', './manifest.webmanifest',
   './brand/logo-capital.png', './brand/logo-capital.webp', './brand/icon-192.png',
