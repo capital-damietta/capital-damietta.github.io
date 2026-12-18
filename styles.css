@@ -556,3 +556,12 @@ h2.sec-title{
 /* lead form at the top, right under the hero */
 .lead-top{padding:clamp(26px,5vw,44px) 0 0;background:var(--bg)}
 .lead-top .lead{margin-top:0}
+
+/* hero a little shorter on phones so the form starts on the first screen */
+@media (max-width:620px){
+  .hero{min-height:78svh}
+  .hero-in{padding-bottom:clamp(60px,12vw,84px)}
+}
+/* tighten the gap the empty panels leave behind */
+.area-panel .area-empty{margin-bottom:0}
+.units .area-panel:last-child .area-empty{margin-bottom:0}
