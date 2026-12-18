@@ -66,6 +66,28 @@
     apply('all');
   }
 
+
+  /* ---- lead form: compose a WhatsApp message from the fields ---- */
+  var lead = document.getElementById('lead');
+  if (lead) {
+    lead.addEventListener('submit', function (event) {
+      var nameEl = document.getElementById('lead-name');
+      var phoneEl = document.getElementById('lead-phone');
+      var wantEl = lead.querySelector('input[name="want"]:checked');
+      var name = (nameEl && nameEl.value || '').trim();
+      var phone = (phoneEl && phoneEl.value || '').replace(/[^0-9+]/g, '');
+      var want = wantEl ? wantEl.value : '';
+      if (name.length < 2 || phone.replace(/\D/g, '').length < 10) { return; }
+      event.preventDefault();
+      var text = 'السلام عليكم Ehab Taha،\n'
+        + 'أنا ' + name + '.\n'
+        + 'مهتم بـ: ' + want + '.\n'
+        + 'رقمي: ' + phone + '\n'
+        + '(من موقع CAPITAL)';
+      window.open('https://wa.me/201092875781?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    });
+  }
+
   /* ---- per-unit link ---- */
   var copyUnit = function (btn) {
     var id = btn.getAttribute('data-copy');
