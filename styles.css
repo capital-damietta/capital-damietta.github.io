@@ -309,14 +309,16 @@ h2.sec-title{
 .band-note a:hover{border-color:var(--red-soft)}
 @media (min-width:900px){
   .band-grid{grid-template-columns:1fr 1.02fr;align-items:end;gap:clamp(30px,5vw,64px)}
-  .band-nums{border-block-start:0;padding-block-start:0;padding-block-end:4px}
+  .band-nums{border-block-start:0;padding-block-start:0;padding-block-end:8px}
+  .band-nums b{font-size:clamp(44px,4.6vw,64px)}
+  .band-nums span{font-size:12.5px}
 }
 
 /* ---------- trust ---------- */
 .trust{padding:var(--sec) 0;background:var(--bg-2);border-block:1px solid var(--line)}
 .trust .sec-title{margin-block-end:clamp(26px,4.6vw,40px)}
 .points{list-style:none;margin:0;padding:0;display:grid;gap:clamp(18px,3vw,28px)}
-@media (min-width:860px){.points{grid-template-columns:1fr 1fr;gap:30px 56px}}
+@media (min-width:860px){.points{grid-template-columns:1fr 1fr;gap:30px 56px}.points li:last-child{grid-column:1/-1}}
 .points li{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;
   padding-block-start:18px;border-block-start:1px solid var(--line)}
 .points .num{font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.12em;color:var(--text-3);
