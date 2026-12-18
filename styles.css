@@ -576,7 +576,7 @@ h2.sec-title{
 .hero-plain .hero-veil,.hero-plain .hero-fade{display:none}
 .hero-plain{align-items:center}
 .hero-plain .hero-in{padding-block:clamp(104px,22vw,150px) clamp(60px,12vw,96px);align-items:center;text-align:center}
-.hero-plain .hero-mark{display:block;height:clamp(84px,21vw,124px);width:auto;margin:0 auto clamp(26px,5.4vw,38px);filter:drop-shadow(0 14px 34px rgba(0,0,0,.65))}
+.hero-plain .hero-mark{display:block;height:clamp(102px,25vw,140px);width:auto;margin:0 auto clamp(26px,5.4vw,38px);filter:drop-shadow(0 14px 34px rgba(0,0,0,.65))}
 .hero-plain h1{max-width:16ch;margin-inline:auto}
 .hero-plain .hero-sub{margin-inline:auto}
 .hero-plain .hero-cta{margin-inline:auto}
