@@ -605,7 +605,7 @@ h2.sec-title{
 section[id],form[id]{scroll-margin-top:74px}
 
 /* install-app strip */
-.install-bar{padding:clamp(14px,3vw,20px) 0 0;background:var(--bg)}
+.install-bar{padding:calc(64px + clamp(8px,2vw,12px)) 0 0;background:var(--bg)}
 .install-in{display:flex;align-items:center;gap:12px;padding:11px 13px;
   border:1px solid rgba(239,106,114,.42);border-radius:14px;
   background:linear-gradient(180deg,rgba(190,26,34,.18) 0%,rgba(12,12,14,.9) 100%)}
