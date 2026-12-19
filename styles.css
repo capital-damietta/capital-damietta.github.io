@@ -94,7 +94,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .hdr-logo-link{display:inline-flex;align-items:center;min-height:44px}
 .hdr-logo{height:30px;width:auto;opacity:.96;border-radius:3px}
 .hdr-cta{
-  display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 14px;
+  display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 15px;
   border:1px solid var(--line-2);border-radius:var(--r-pill);
   color:var(--ink);font-size:12.5px;font-weight:600;
   transition:background .25s var(--ease),border-color .25s var(--ease);
@@ -122,15 +122,15 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 }
 .install-actions{flex:none;display:inline-flex;align-items:center;gap:4px}
 .install-go{
-  min-height:32px;padding:0 13px;border:1px solid rgba(241,138,144,.4);border-radius:var(--r-pill);
+  min-height:36px;padding:0 15px;border:1px solid rgba(241,138,144,.4);border-radius:var(--r-pill);
   background:rgba(179,22,31,.16);color:#fff;font-family:var(--body);
   font-size:12px;font-weight:700;cursor:pointer;
   transition:background .2s var(--ease),border-color .2s var(--ease);
 }
 .install-go:hover{background:rgba(179,22,31,.3);border-color:var(--red-ink)}
 .install-close{
-  width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;
-  border-radius:50%;color:var(--ink-3);font-size:17px;line-height:1;cursor:pointer;
+  width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;
+  border-radius:50%;color:var(--ink-3);font-size:18px;line-height:1;cursor:pointer;
   transition:color .2s var(--ease),background .2s var(--ease);
 }
 .install-close:hover{color:var(--ink);background:rgba(255,255,255,.07)}
@@ -281,7 +281,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .quick-label{flex:none;margin:0;font-size:11px;color:var(--ink-3);letter-spacing:.04em}
 .quick-list{display:flex;gap:7px;list-style:none;margin:0;padding:0;flex:none}
 .quick-list a{
-  display:inline-flex;align-items:center;min-height:36px;padding:0 14px;
+  display:inline-flex;align-items:center;min-height:40px;padding:0 15px;
   border:1px solid var(--line-2);border-radius:var(--r-pill);
   font-size:12.5px;font-weight:600;color:var(--ink-2);white-space:nowrap;
   background:rgba(255,255,255,.02);
@@ -311,7 +311,7 @@ section[id],form[id]{scroll-margin-top:76px}
 /* filter chips (only shown when units exist) */
 .chips{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-block-end:clamp(18px,4vw,28px)}
 .chip{
-  min-height:36px;padding:0 14px;border:1px solid var(--line-2);border-radius:var(--r-pill);
+  min-height:40px;padding:0 15px;border:1px solid var(--line-2);border-radius:var(--r-pill);
   font-size:12.5px;font-weight:600;color:var(--ink-2);white-space:nowrap;
   transition:background .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease);
 }
