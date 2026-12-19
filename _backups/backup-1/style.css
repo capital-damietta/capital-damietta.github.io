@@ -1,0 +1,172 @@
+html, body, #root { margin: 0; min-height: 100%; }
+body { background: #fff; }
+
+/* CAPITAL — real estate page. Page-level design only. */
+.dam{
+    --noir:#08080a; --noir-2:#101013; --red:#b3161f; --red-2:#d0202c;
+    --ink:#141416; --muted:#6d6866; --line:#e6e2e0; --line-dark:rgba(255,255,255,.14);
+    --paper:#ffffff; --paper-2:#f7f5f4;
+    font-family:'DamSans','Noto Sans Arabic','SF Arabic','Segoe UI',Tahoma,sans-serif;
+    color:var(--ink); background:#fff; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+.dam *,.dam *::before,.dam *::after{box-sizing:border-box}
+.dam h1,.dam h2,.dam h3{margin:0;line-height:1.22;font-weight:700;letter-spacing:-.01em}
+.dam p{margin:0}
+.dam img{display:block;max-width:100%}
+.dam-wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.dam-ico{width:18px;height:18px;flex:none}
+
+/* buttons */
+.dam-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border:1px solid transparent;border-radius:2px;font-family:inherit;font-size:15px;font-weight:700;text-decoration:none;cursor:pointer;transition:background .22s ease,color .22s ease,border-color .22s ease,transform .22s ease}
+.dam-btn:hover{transform:translateY(-1px)}
+.dam-btn-red{background:var(--red);color:#fff}
+.dam-btn-red:hover{background:var(--red-2)}
+.dam-btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.38)}
+.dam-btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.dam-btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.32)}
+.dam-btn-line:hover{border-color:#fff}
+
+/* hero */
+.dam-hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:
+        radial-gradient(120% 70% at 50% 108%,rgba(208,32,44,.55) 0%,rgba(208,32,44,0) 60%),
+        linear-gradient(180deg,#070708 0%,#0a0a0c 26%,#2a0c10 55%,#7d1219 80%,#a8161f 100%);
+}
+.dam-head{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1180px;margin:0 auto;padding:20px}
+.dam-logo{height:20px;width:auto}
+.dam-head-cta{display:inline-flex;align-items:center;min-height:38px;padding:0 16px;border:1px solid rgba(255,255,255,.34);border-radius:2px;color:#fff;font-size:13px;text-decoration:none;transition:background .22s,border-color .22s}
+.dam-head-cta:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.dam-hero-in{max-width:1180px;margin:0 auto;padding:26px 20px 104px;text-align:center;display:grid;justify-items:center}
+.dam-hero-logo{width:min(80%,540px);height:auto;margin:6px auto 40px;filter:drop-shadow(0 24px 48px rgba(0,0,0,.55))}
+.dam-hero h1{font-size:clamp(27px,7.2vw,54px);line-height:1.16;max-width:20ch;text-wrap:balance}
+.dam-hero-sub{margin-top:16px;font-size:15px;color:rgba(255,255,255,.72)}
+.dam-hero-sub span{opacity:.6;padding:0 4px}
+.dam-hero-lead{margin-top:10px;max-width:46ch;font-size:14.5px;line-height:1.85;color:rgba(255,255,255,.58)}
+.dam-hero-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:28px}
+
+/* search bar */
+.dam-search{max-width:1180px;margin:-70px auto 0;padding:0 20px;position:relative;z-index:3}
+.dam-search-in{background:#fff;border-radius:2px;box-shadow:0 30px 70px rgba(8,8,10,.22);padding:18px;display:grid;gap:16px}
+.dam-field{display:grid;gap:8px;min-width:0}
+.dam-field-label{font-size:11.5px;letter-spacing:.06em;color:var(--muted)}
+.dam-chips{display:flex;flex-wrap:wrap;gap:6px}
+.dam-chip{font-family:inherit;font-size:13px;min-height:38px;padding:0 14px;border:1px solid transparent;border-radius:2px;background:#f4f2f1;color:#4a4644;cursor:pointer;transition:background .2s,color .2s}
+.dam-chip:hover{background:#eae6e4;color:var(--ink)}
+.dam-chip[aria-pressed="true"]{background:var(--noir);color:#fff}
+.dam-search-go{display:flex;align-items:center;justify-content:center;min-height:52px;background:var(--red);border-radius:2px;color:#fff;font-size:15px;font-weight:700;text-decoration:none;transition:background .22s}
+.dam-search-go:hover{background:var(--red-2)}
+
+/* stats strip */
+.dam-strip{background:#fff;border-bottom:1px solid var(--line)}
+.dam-strip-in{max-width:1180px;margin:0 auto;padding:30px 20px;display:grid;grid-template-columns:1fr 1fr;gap:26px 16px}
+.dam-stat{display:flex;flex-direction:column;align-items:flex-start;text-align:right}
+.dam-stat strong{display:block;font-size:20px;font-weight:700;line-height:1.25;color:var(--ink);letter-spacing:-.01em}
+.dam-stat span{display:block;margin-top:4px;font-size:11.5px;color:var(--muted)}
+
+/* section furniture */
+.dam-kicker{margin:0 0 10px;font-size:11.5px;letter-spacing:.18em;color:var(--red);text-transform:uppercase}
+.dam-trust .dam-kicker{color:var(--red)}
+.dam-contact .dam-kicker{color:#e8565f}
+.dam-sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.dam-sec-head h2{font-size:clamp(24px,5.6vw,38px)}
+.dam-count{margin:0;font-size:13px;color:var(--muted)}
+.dam-note{margin:16px 0 0;padding:12px 14px;border-inline-start:2px solid var(--red);background:var(--paper-2);font-size:12.5px;line-height:1.8;color:var(--muted)}
+
+/* units */
+.dam-units{padding:60px 0 68px;background:#fff}
+.dam-grid{display:grid;grid-template-columns:1fr;gap:24px;margin-top:30px}
+.dam-card{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;transition:box-shadow .35s ease,transform .35s ease,border-color .35s ease}
+.dam-card:hover{transform:translateY(-2px);box-shadow:0 18px 44px rgba(10,10,12,.09);border-color:#d8d2cf}
+.dam-media{position:relative;overflow:hidden;aspect-ratio:4/3;background:#efeceb}
+.dam-media img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.3,1)}
+.dam-card:hover .dam-media img{transform:scale(1.05)}
+.dam-badge{position:absolute;top:12px;inset-inline-start:12px;background:rgba(8,8,10,.82);color:#fff;font-size:11px;letter-spacing:.06em;padding:5px 10px}
+.dam-card-body{padding:20px 20px 18px;display:flex;flex-direction:column;gap:14px}
+.dam-lead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.dam-price{font-size:26px;font-weight:700;color:var(--ink);letter-spacing:-.02em;white-space:nowrap;line-height:1.1}
+.dam-price span{font-size:12.5px;font-weight:400;color:var(--muted)}
+.dam-size{font-size:14px;font-weight:600;color:#5c5754;white-space:nowrap}
+.dam-meta{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:13.5px;line-height:1.75;color:var(--muted);flex:1 1 auto}
+.dam-card-cta{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;margin-top:2px;border:1px solid var(--ink);border-radius:2px;color:var(--ink);font-size:14px;font-weight:600;text-decoration:none;transition:background .22s,color .22s,border-color .22s}
+.dam-card-cta:hover{background:var(--red);border-color:var(--red);color:#fff}
+.dam-fine{margin:0;font-size:11.5px;line-height:1.7;color:#9c9693}
+.dam-empty{border:1px solid var(--line);padding:26px;display:grid;gap:12px;justify-items:start;margin-top:26px}
+.dam-empty h3{font-size:18px}
+.dam-empty p{font-size:14px;color:var(--muted)}
+
+/* trust */
+.dam-trust{background:var(--paper-2);padding:66px 0 70px}
+.dam-trust h2{color:var(--ink)}
+.dam-points{list-style:none;margin:28px 0 0;padding:0;display:grid}
+.dam-points li{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;padding:24px 0;border-top:1px solid var(--line)}
+.dam-num{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--red);padding-top:2px}
+.dam-points p{font-size:15.5px;line-height:1.9;color:#3d3936}
+
+/* area */
+.dam-area{background:#fff;padding:66px 0 70px}
+.dam-area-in{display:grid;gap:30px}
+.dam-area-lead{margin-top:14px;font-size:14.5px;line-height:1.9;color:var(--muted);max-width:52ch}
+.dam-facts{margin:22px 0 0;padding:0;display:grid}
+.dam-facts div{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:baseline;padding:11px 0;border-top:1px solid var(--line)}
+.dam-facts dt{font-size:12.5px;color:var(--muted);min-width:88px}
+.dam-facts dd{margin:0;font-size:14.5px;font-weight:600;color:var(--ink)}
+.dam-src{margin-top:16px;font-size:12.5px;line-height:1.8;color:var(--muted)}
+.dam-src a{color:var(--red);text-decoration:underline;text-underline-offset:3px}
+.dam-area-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* contact */
+.dam-contact{color:#fff;padding:64px 0 68px;background:linear-gradient(180deg,#0a0a0c 0%,#1d0a0d 55%,#65121a 100%)}
+.dam-contact h2{color:#fff}
+.dam-contact-in{display:grid;gap:30px}
+.dam-contact-lead{margin-top:14px;font-size:14.5px;line-height:1.9;color:rgba(255,255,255,.62);max-width:44ch}
+.dam-contact-card{border:1px solid rgba(255,255,255,.18);padding:24px;background:rgba(255,255,255,.03)}
+.dam-contact-name{font-size:17px;font-weight:700}
+.dam-contact-phone{display:inline-block;margin:6px 0 20px;font-size:21px;font-weight:700;letter-spacing:.03em;color:#fff;text-decoration:none}
+.dam-contact-phone:hover{color:#f0a2a7}
+.dam-contact-actions{display:flex;flex-wrap:wrap;gap:10px}
+
+/* footer */
+.dam-foot{background:#070708;color:rgba(255,255,255,.42);padding:26px 0 30px}
+.dam-foot-logo{height:15px;width:auto;opacity:.55;margin-bottom:12px}
+.dam-foot p{font-size:11.5px;line-height:1.8}
+
+/* motion */
+.dam-js .dam-rv{opacity:0;transform:translateY(16px)}
+.dam-js .dam-rv.in{opacity:1;transform:none;transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.3,1)}
+@media (prefers-reduced-motion: reduce){
+    .dam-js .dam-rv{opacity:1;transform:none}
+    .dam-card,.dam-media img,.dam-btn{transition:none}
+}
+
+@media (min-width:700px){
+    .dam-strip-in{grid-template-columns:repeat(4,1fr);gap:24px}
+    .dam-grid{grid-template-columns:1fr 1fr}
+    .dam-hero-in{padding-bottom:118px}
+}
+@media (min-width:760px){
+    .dam-points{grid-template-columns:1fr 1fr;column-gap:52px}
+}
+@media (min-width:900px){
+    .dam-wrap,.dam-head,.dam-hero-in,.dam-strip-in,.dam-search{padding-inline:32px}
+    .dam-search-in{grid-template-columns:repeat(3,1fr);align-items:start;gap:22px;padding:22px}
+    .dam-search-go{grid-column:1 / -1;min-height:54px}
+    .dam-area-in{grid-template-columns:1.05fr .95fr;align-items:center;gap:56px}
+    .dam-contact-in{grid-template-columns:1fr auto;align-items:center;gap:48px}
+    .dam-units,.dam-trust,.dam-area,.dam-contact{padding-top:84px;padding-bottom:88px}
+    .dam-hero-in{padding-top:48px}
+    .dam-logo{height:24px}
+}
+@media (min-width:1080px){
+    .dam-grid{grid-template-columns:repeat(3,1fr)}
+}
+
+/* card pieces */
+.dam-card-title{font-size:16.5px;line-height:1.5;font-weight:700;color:var(--ink)}
+.dam-card-place{margin-top:4px;font-size:12px;letter-spacing:.02em;color:#9c9693}
+.dam-terms{margin:0;font-size:13px;line-height:1.7;color:var(--red);font-weight:600}
+.dam-na{font-size:15px;font-weight:600;color:#a8a29f;letter-spacing:0;white-space:normal}
+
+/* avatar */
+.dam-avatar{width:92px;height:92px;border-radius:50%;object-fit:cover;object-position:50% 22%;border:2px solid rgba(255,255,255,.26);margin-bottom:16px;background:#1a1416}
+@media (min-width:700px){.dam-avatar{width:104px;height:104px}}
