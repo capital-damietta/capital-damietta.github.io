@@ -209,58 +209,6 @@
   }
 
 
-  /* ---- per-unit link ---- */
-  var copyUnit = function (btn) {
-    var fixed = btn.getAttribute('data-copy-url');
-    if (fixed) {
-      var copyFixed = function () { return fixed; };
-    }
-    var id = btn.getAttribute('data-copy');
-    if (!id && !fixed) { return; }
-    var url = fixed || (window.location.origin + window.location.pathname.replace(/[^/]*$/, '') + id + '.html');
-    var done = function () {
-      var label = btn.querySelector('.copy-txt');
-      if (!label) { return; }
-      var original = label.textContent;
-      btn.classList.add('done');
-      label.textContent = 'تم النسخ';
-      window.setTimeout(function () {
-        btn.classList.remove('done');
-        label.textContent = original;
-      }, 2200);
-    };
-    var fallback = function () {
-      var field = document.createElement('textarea');
-      field.value = url;
-      field.setAttribute('readonly', '');
-      field.style.position = 'fixed';
-      field.style.opacity = '0';
-      document.body.appendChild(field);
-      field.select();
-      try { document.execCommand('copy'); done(); } catch (e) { window.prompt('رابط الوحدة', url); }
-      document.body.removeChild(field);
-    };
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(url).then(done, fallback);
-    } else {
-      fallback();
-    }
-  };
-  Array.prototype.forEach.call(document.querySelectorAll('.copy-btn'), function (btn) {
-    btn.addEventListener('click', function () { copyUnit(btn); });
-  });
-
-  /* ---- highlight the unit a link points at ---- */
-  var markTarget = function () {
-    var id = window.location.hash.slice(1);
-    if (!id) { return; }
-    var el = document.getElementById(id);
-    if (!el || !el.classList.contains('card')) { return; }
-    el.classList.add('is-target');
-    window.setTimeout(function () { el.classList.remove('is-target'); }, 4200);
-  };
-  window.addEventListener('hashchange', markTarget);
-  markTarget();
 })();
 
 /* installable app */
