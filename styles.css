@@ -169,13 +169,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   transition:background .25s var(--ease),transform .25s var(--ease);
 }
 .hero-cta:hover{background:var(--red-hi);transform:translateY(-1px)}
-.hero-scroll{
-  position:absolute;inset-block-end:clamp(20px,4vw,30px);inset-inline:0;margin-inline:auto;
-  z-index:3;display:inline-flex;flex-direction:column;align-items:center;gap:8px;width:max-content;
-  font-size:10px;letter-spacing:.22em;color:rgba(255,255,255,.45);
-}
-.hero-scroll::after{content:"";width:1px;height:34px;background:linear-gradient(rgba(255,255,255,.45),rgba(255,255,255,0))}
-@media (max-width:900px){.hero-scroll{display:none}}
+/* the hero CTA already leads to the units; no second scroll cue */
+.hero-scroll{display:none}
+
 
 /* typographic hero (current) */
 .hero-plain{
